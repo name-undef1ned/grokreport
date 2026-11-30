@@ -1,0 +1,393 @@
+{
+  "date": "2026-11-30",
+  "asof_et": "2026-11-30T05:30:00-05:00",
+  "asof_taipei": "2026-11-30T18:30:00+08:00",
+  "stage": "final",
+  "version": "premarket-es-spy-gc-2026-11-30",
+  "scope": {
+    "ETH": {
+      "instrument": "/ES",
+      "source": "TradingView CME_MINI:ES1!",
+      "contract": "ES1! continuous (previously identified as ESZ26, expiry 2026-12-18; OI not re-verified this run)",
+      "session": "CME Globex; Monday session still forming at cutoff. Prior Friday 2026-11-27 early close 13:15 ET. Thursday 2026-11-26 no official settlement."
+    },
+    "RTH": {
+      "volume_ohlc_rvol": "SPY",
+      "index_levels": "SPX",
+      "note": "SPX has no directly traded volume. Friday 2026-11-27 cash early close 13:00 ET. Today is the first full 09:30-16:00 ET cash session after Thanksgiving and the last trading day of November. EST (no DST)."
+    },
+    "gold": {
+      "instrument": "/GC",
+      "source": "TradingView COMEX:GC1!",
+      "display": "Gold continuous front (GC1!)",
+      "note": "GC futures technicals are not equity GEX. Do not mix with spot or other months."
+    },
+    "notes": "Independent catalyst_stocks remain core. scenarios=[]. Do not relabel Nasdaq/QQQ levels as S&P. Yahoo geo-blocked this run; TV is the native price source."
+  },
+  "scenarios": [],
+  "symbols": {
+    "ES": {
+      "source": "TradingView CME_MINI:ES1! (streaming)",
+      "asof_et": "2026-11-30T05:30:00-05:00",
+      "last": 7344,
+      "change_vs_settle_pct": 0.489,
+      "prior_official_settle": 7308.25,
+      "prior_settle_date": "2026-11-27",
+      "prior_session_ohlc": {
+        "open": 7190.5,
+        "high": 7343,
+        "low": 7187,
+        "close": 7308.25,
+        "volume": 1165689,
+        "note": "Friday trade date including post-Wednesday Globex; early close"
+      },
+      "wed_official_settle": 7195.75,
+      "monday_session_forming": {
+        "open": 7318,
+        "high": 7374.5,
+        "high_et": "03:00",
+        "low": 7309.25,
+        "low_et": "18:00 Sunday",
+        "last": 7344,
+        "volume": 136213
+      },
+      "basis_vs_spx_fri_close": {
+        "es_settle": 7308.25,
+        "spx_close": 7297.49,
+        "premium_pts": 10.76,
+        "note": "Friday cash close basis only; overnight ES vs stale SPX is not a live cash-session basis"
+      },
+      "levels": [
+        {
+          "px": 7374.5,
+          "side": "resistance",
+          "sources": "Monday session high, 15m 2026-11-30 03:00 ET"
+        },
+        {
+          "px": 7343,
+          "side": "resistance",
+          "sources": "Friday trade-date high"
+        },
+        {
+          "px": 7308.25,
+          "side": "support",
+          "sources": "Friday official settlement"
+        },
+        {
+          "px": 7309.25,
+          "side": "support",
+          "sources": "Monday session low, 15m near Sunday 18:00 ET"
+        },
+        {
+          "px": 7195.75,
+          "side": "support",
+          "sources": "Wednesday official settlement"
+        },
+        {
+          "px": 6982.5,
+          "side": "support",
+          "sources": "Wednesday session low 09:45 ET (background)"
+        }
+      ]
+    },
+    "SPY": {
+      "source": "TradingView AMEX:SPY daily + premarket_*",
+      "prior_rth_date": "2026-11-27",
+      "prior_rth_ohlc": {
+        "open": 725.86,
+        "high": 729.15,
+        "low": 719.61,
+        "close": 728.32,
+        "volume": 40442229
+      },
+      "prior_rth_chg_pct": 1.621,
+      "rvol_10": 0.56,
+      "mean_volume_10": 72268470,
+      "rvol_note": "Friday was a 3.5h early close; mean is 10 prior full sessions 11-12 through 11-25. Do not auto-tag 缩量.",
+      "clv": 0.913,
+      "gap": {
+        "prior_close": 716.7,
+        "open": 725.86,
+        "gap_pct": 1.278,
+        "low": 719.61,
+        "filled": false,
+        "unfilled_older_gap": {
+          "from": 718.78,
+          "note": "Tue close still unfilled; Friday low 719.61"
+        }
+      },
+      "premkt": {
+        "last": 731.77,
+        "pct": 0.474,
+        "volume": 49611,
+        "asof_et": "05:30",
+        "label": "thin/early"
+      },
+      "levels": [
+        {
+          "px": 731.77,
+          "side": "resistance",
+          "sources": "TV PM last ~05:30 ET, thin"
+        },
+        {
+          "px": 729.15,
+          "side": "resistance",
+          "sources": "Friday RTH high"
+        },
+        {
+          "px": 728.32,
+          "side": "support",
+          "sources": "Friday RTH close"
+        },
+        {
+          "px": 719.61,
+          "side": "support",
+          "sources": "Friday RTH low 10:00 ET"
+        },
+        {
+          "px": 718.78,
+          "side": "support",
+          "sources": "Tuesday RTH close, unfilled gap"
+        },
+        {
+          "px": 716.7,
+          "side": "support",
+          "sources": "Wednesday RTH close"
+        }
+      ]
+    },
+    "SPX": {
+      "source": "TradingView SP:SPX (delayed_streaming_600); close matches CNBC/Reuters/AP/Yahoo history",
+      "prior_rth_date": "2026-11-27",
+      "prior_rth_ohlc": {
+        "open": 7262.61,
+        "high": 7304.1,
+        "low": 7211.46,
+        "close": 7297.49,
+        "volume_field": 1715427517,
+        "volume_note": "index composite, not tradable SPX volume; do not compute RVOL"
+      },
+      "prior_rth_chg_pct": 1.597,
+      "clv": 0.929,
+      "gap": {
+        "prior_close": 7182.78,
+        "open": 7262.61,
+        "low": 7211.46,
+        "filled": false,
+        "unfilled_older_gap": {
+          "from": 7201.09,
+          "note": "Tue close still unfilled"
+        }
+      },
+      "levels": [
+        {
+          "px": 7304.1,
+          "side": "resistance",
+          "sources": "Friday high"
+        },
+        {
+          "px": 7297.49,
+          "side": "support",
+          "sources": "Friday close"
+        },
+        {
+          "px": 7211.46,
+          "side": "support",
+          "sources": "Friday low"
+        },
+        {
+          "px": 7201.09,
+          "side": "support",
+          "sources": "Tuesday close, unfilled gap"
+        },
+        {
+          "px": 7182.78,
+          "side": "support",
+          "sources": "Wednesday close"
+        }
+      ]
+    },
+    "GC": {
+      "source": "TradingView COMEX:GC1! (streaming)",
+      "asof_et": "2026-11-30T05:30:00-05:00",
+      "last": 3682,
+      "prior_session_ohlc": {
+        "open": 3619.8,
+        "high": 3712.8,
+        "low": 3578.8,
+        "close": 3668.5,
+        "volume": 228331,
+        "date": "2026-11-27"
+      },
+      "monday_session_forming": {
+        "open": 3684.1,
+        "high": 3731.3,
+        "high_et": "20:00 Sunday",
+        "low": 3672.6,
+        "low_et": "00:30 Monday",
+        "last": 3682,
+        "volume": 52497
+      },
+      "levels": [
+        {
+          "px": 3731.3,
+          "side": "resistance",
+          "sources": "Monday session high, 15m 2026-11-29 20:00 ET"
+        },
+        {
+          "px": 3712.8,
+          "side": "resistance",
+          "sources": "Friday high"
+        },
+        {
+          "px": 3668.5,
+          "side": "support",
+          "sources": "Friday daily close"
+        },
+        {
+          "px": 3672.6,
+          "side": "support",
+          "sources": "Monday session low, 15m 2026-11-30 00:30 ET"
+        },
+        {
+          "px": 3578.8,
+          "side": "support",
+          "sources": "Friday low"
+        },
+        {
+          "px": 3425.2,
+          "side": "support",
+          "sources": "Wednesday low (background)"
+        }
+      ]
+    }
+  },
+  "cross_asset": {
+    "ust_10y": {
+      "value": 4.926,
+      "change_pct": -0.203,
+      "session": "4.924-4.956",
+      "source": "TradingView TVC:US10Y",
+      "asof_et": "05:30"
+    },
+    "ust_2y": {
+      "value": 4.716,
+      "change_pct": 0.127,
+      "session": "4.706-4.731",
+      "source": "TradingView TVC:US02Y",
+      "asof_et": "05:30"
+    },
+    "tips_10y": {
+      "value": 2.79,
+      "date": "2026-11-27",
+      "prior": 2.73,
+      "prior_date": "2026-11-25",
+      "change_bp": 6,
+      "source": "US Treasury par real yield curve; FRED DFII10 unavailable this run"
+    },
+    "dxy": {
+      "value": 104.309,
+      "change_pct": 0.263,
+      "session": "103.988-104.349",
+      "source": "TradingView TVC:DXY",
+      "asof_et": "05:30"
+    },
+    "copper": {
+      "value": 5.5885,
+      "change_pct": -0.214,
+      "prior_close": 5.6005,
+      "session": "5.568-5.653",
+      "source": "TradingView COMEX:HG1!",
+      "asof_et": "05:30"
+    },
+    "wti": {
+      "value": 83.95,
+      "change_pct": 1.047,
+      "session": "82.71-84.55",
+      "source": "TradingView NYMEX:CL1!",
+      "asof_et": "05:30"
+    },
+    "silver": {
+      "value": 44.195,
+      "change_pct": 1.13,
+      "session": "43.84-45.23",
+      "source": "TradingView COMEX:SI1!",
+      "asof_et": "05:15"
+    },
+    "vix": {
+      "value": 23.62,
+      "prior_close": 23.56,
+      "source": "TradingView CBOE:VIX delayed_streaming_900",
+      "asof_et": "05:30"
+    },
+    "fear_greed": {
+      "score": 24.9,
+      "rating": "extreme fear",
+      "ts_utc": "2026-11-30T09:50:01Z",
+      "prev_close": 24.9,
+      "week_ago": 14.9,
+      "source": "pipeline CNN F&G scrape"
+    },
+    "tlt": {
+      "prior_close": 81.27,
+      "prior_chg_pct": -1.179,
+      "premkt": 81.56,
+      "premkt_pct": 0.357,
+      "premkt_volume": 55154,
+      "source": "TradingView NASDAQ:TLT"
+    }
+  },
+  "gamma": {
+    "status": "unavailable",
+    "error": "pipeline gamma module failed (Yahoo/CBOE path); no GEX invented"
+  },
+  "catalyst_stocks": [
+    {
+      "ticker": "NVDA",
+      "rank": 1,
+      "score": null,
+      "score_note": "no invented precision",
+      "catalyst": "Gigabyte TSE statement tracing reported China-found Nvidia-chip servers to a Malaysia customer sample (DJ 2026-11-30 04:28 ET); Huang congressional appearances this week reported by Yahoo/secondary outlets, official committee calendar not verified",
+      "source": "Dow Jones Newswires via TradingView; Yahoo Finance premarket note 05:00 ET",
+      "ts_taipei": "2026-11-30T18:30:00+08:00",
+      "gap_pct": 1.738,
+      "rvol_prev": 0.396,
+      "attention": "ApeWisdom WSB mentions 147 vs 37 prior 24h, rank 1 (pipeline 11-30)",
+      "level_above": 151.98,
+      "level_below": 145.39,
+      "evidence": "Friday RTH 151.895/151.98/145.39/150.49, +0.80%, RVOL10 0.396 (early close), lagged SOXX +4.76%. TV PM ~05:30 ET 148.96 (-1.02%), volume 1,357,527, still early. SOXX PM +2.51%.",
+      "bias": "company-specific event; relative lag vs semiconductor basket already observed; not cleaner than the index",
+      "confirm": "RTH lag vs SOXX/SPY persists on near-normal volume, and acceptance below 145.39 or failure to reclaim 151.98",
+      "invalid": "RTH reclaims Friday high 151.98 and resynchronizes with SOXX, or the PM decline is reversed in the opening auction with meaningful volume"
+    },
+    {
+      "ticker": "ANT",
+      "rank": 2,
+      "score": null,
+      "score_note": "no invented precision; IPO 2026-11-19 so 10d average volume unavailable on TV",
+      "catalyst": "Friday already-traded +10.98% on 143.7M shares; Reuters 03:13 ET Australian state pauses large data-centre application until 2027; FirstSquawk 09:36 UTC talks to lease GS AI data centre in Korea (single source, talks only)",
+      "source": "TradingView OHLCV; Reuters headline via TradingView 03:13 ET; FirstSquawk 09:36 UTC",
+      "ts_taipei": "2026-11-30T18:30:00+08:00",
+      "gap_pct": 2.657,
+      "rvol_prev": null,
+      "attention": "Financial press; WSB leaderboard this run did not show ANT in the top ranks",
+      "level_above": 93.39,
+      "level_below": 84.51,
+      "evidence": "Friday RTH 84.99/93.39/84.51/91.88, +10.98%, volume 143,746,321, CLV 0.830. TV PM ~05:30 ET 96.25 (+4.76%), volume 1,343,754, early but relatively sizable. Australia pause and Korea talks are contemporaneous and opposite-signed.",
+      "bias": "event-driven, two-sided headlines; large/liquid post-IPO name; not verified as an S&P 500 constituent",
+      "confirm": "RTH holds above Friday close with substantial volume and no upgrade of the Australia pause into a project cancellation",
+      "invalid": "volume break of 84.51, or official project cancellation with a simultaneous price decline"
+    }
+  ],
+  "evidence_gaps": [
+    "Yahoo Finance geo-blocked from this box; prices taken from TradingView",
+    "FRED DFII10 no response; Treasury real curve used through 2026-11-27 only",
+    "GEX/option walls unavailable",
+    "Huang hearing times not verified on official committee calendar",
+    "Australia pause government primary document not fetched; Korea GS lease is single-source",
+    "Friday SPY RVOL compared with full-session 10-day mean, not a 09:30-13:00 early-close mean",
+    "ES open interest / active-contract roll not re-verified this run",
+    "SPY PM high/low timestamps not provided by TV premarket fields",
+    "No new Claude to_grok upload in inbox/"
+  ]
+}

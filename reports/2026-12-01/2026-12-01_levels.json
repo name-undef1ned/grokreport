@@ -1,0 +1,461 @@
+{
+ "version": 1,
+ "date": "2026-12-01",
+ "stage": "final",
+ "generated_et": "2026-12-01 05:23:15 ET",
+ "levels": [
+  {
+   "sym": "QQQ",
+   "px": 683.12,
+   "lo": 683.12,
+   "hi": 683.12,
+   "stars": 1,
+   "score": 1.98,
+   "side": "阻力",
+   "dist_pct": 3.35,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "大阴线开盘 11-05 ×2.1量 683.12"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "A 途经"
+  },
+  {
+   "sym": "QQQ",
+   "px": 676.49,
+   "lo": 676.49,
+   "hi": 676.49,
+   "stars": 1,
+   "score": 2.2,
+   "side": "阻力",
+   "dist_pct": 2.34,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "摆动高 11-19 676.49"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "A 途经"
+  },
+  {
+   "sym": "QQQ",
+   "px": 661.93,
+   "lo": 661.76,
+   "hi": 662.14,
+   "stars": 3,
+   "score": 10.48,
+   "side": "阻力",
+   "dist_pct": 0.14,
+   "source_types": [
+    "枢轴",
+    "盘前",
+    "结构"
+   ],
+   "sources": [
+    "盘前高 662.13",
+    "前日高 661.76",
+    "箱体上沿（11-23 起） 661.76",
+    "R1 662.14",
+    "20日均线 661.9"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "C 箱体上沿 → 5m 收盘站上转 A"
+  },
+  {
+   "sym": "QQQ",
+   "px": 659.52,
+   "lo": 659.34,
+   "hi": 660.0,
+   "stars": 2,
+   "score": 4.88,
+   "side": "支撑",
+   "dist_pct": -0.22,
+   "source_types": [
+    "枢轴",
+    "盘前"
+   ],
+   "sources": [
+    "盘前低 659.34",
+    "整数关口 660"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "C 箱体下沿 → 5m 收盘跌破转 B"
+  },
+  {
+   "sym": "QQQ",
+   "px": 657.95,
+   "lo": 657.77,
+   "hi": 658.15,
+   "stars": 2,
+   "score": 5.82,
+   "side": "支撑",
+   "dist_pct": -0.46,
+   "source_types": [
+    "枢轴",
+    "结构"
+   ],
+   "sources": [
+    "前日 VWAP 657.92",
+    "前收 658.15",
+    "枢轴 P 657.77"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "B 目标 1"
+  },
+  {
+   "sym": "QQQ",
+   "px": 653.49,
+   "lo": 653.39,
+   "hi": 653.77,
+   "stars": 3,
+   "score": 6.22,
+   "side": "支撑",
+   "dist_pct": -1.13,
+   "source_types": [
+    "枢轴",
+    "结构"
+   ],
+   "sources": [
+    "前日低 653.39",
+    "未补缺口上沿 11-30 653.39",
+    "S1 653.77"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "B 目标 2"
+  },
+  {
+   "sym": "QQQ",
+   "px": 651.34,
+   "lo": 651.34,
+   "hi": 651.34,
+   "stars": 1,
+   "score": 1.98,
+   "side": "支撑",
+   "dist_pct": -1.46,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "未补缺口下沿 11-30 651.34"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "B 途经"
+  },
+  {
+   "sym": "QQQ",
+   "px": 647.05,
+   "lo": 647.05,
+   "hi": 647.05,
+   "stars": 1,
+   "score": 2.2,
+   "side": "支撑",
+   "dist_pct": -2.11,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "摆动低 11-05 647.05"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "B 途经"
+  },
+  {
+   "sym": "QQQ",
+   "px": 643.28,
+   "lo": 643.28,
+   "hi": 643.28,
+   "stars": 1,
+   "score": 1.65,
+   "side": "支撑",
+   "dist_pct": -2.68,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "大阴线起跌点 11-20 ×2.2量 643.28"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "B 途经"
+  },
+  {
+   "sym": "QQQ",
+   "px": 638.84,
+   "lo": 638.84,
+   "hi": 638.84,
+   "stars": 1,
+   "score": 1.98,
+   "side": "支撑",
+   "dist_pct": -3.35,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "大阴线开盘 11-20 ×2.2量 638.84"
+   ],
+   "effect": "突破后加速（趋势延续）",
+   "scen": "B 途经"
+  },
+  {
+   "sym": "GC",
+   "px": 3731.3,
+   "lo": 3731.3,
+   "hi": 3731.3,
+   "stars": 1,
+   "score": 3.27,
+   "side": "阻力",
+   "dist_pct": 1.59,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "前日高（CME） 3731.3",
+    "箱体上沿（11-20 起） 3731.3"
+   ],
+   "effect": "突破后易延续（结构位，需 5m 确认）",
+   "scen": "A 途经"
+  },
+  {
+   "sym": "GC",
+   "px": 3676.49,
+   "lo": 3675.0,
+   "hi": 3677.23,
+   "stars": 2,
+   "score": 3.91,
+   "side": "阻力",
+   "dist_pct": 0.1,
+   "source_types": [
+    "枢轴",
+    "结构"
+   ],
+   "sources": [
+    "前时段 VWAP 3676.5",
+    "枢轴 P 3677.23",
+    "整数关口 3675"
+   ],
+   "effect": "突破后易延续（结构位，需 5m 确认）",
+   "scen": "C 箱体上沿 → 5m 收盘站上转 A"
+  },
+  {
+   "sym": "GC",
+   "px": 3665.8,
+   "lo": 3665.8,
+   "hi": 3665.8,
+   "stars": 1,
+   "score": 1.5,
+   "side": "支撑",
+   "dist_pct": -0.19,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "前结算 3665.8"
+   ],
+   "effect": "参考位（无期权 gamma）",
+   "scen": "箱体内参考"
+  },
+  {
+   "sym": "GC",
+   "px": 3634.27,
+   "lo": 3633.8,
+   "hi": 3634.6,
+   "stars": 1,
+   "score": 3.13,
+   "side": "支撑",
+   "dist_pct": -1.05,
+   "source_types": [
+    "结构"
+   ],
+   "sources": [
+    "前日低（CME） 3634.6",
+    "大阴线开盘 11-20 ×1.7量 3633.8"
+   ],
+   "effect": "突破后易延续（结构位，需 5m 确认）",
+   "scen": "箱体内参考"
+  },
+  {
+   "sym": "GC",
+   "px": 3577.32,
+   "lo": 3575.0,
+   "hi": 3578.25,
+   "stars": 1,
+   "score": 2.1,
+   "side": "支撑",
+   "dist_pct": -2.6,
+   "source_types": [
+    "枢轴",
+    "结构"
+   ],
+   "sources": [
+    "箱体中点（11-20 起） 3578.25",
+    "整数关口 3575"
+   ],
+   "effect": "突破后易延续（结构位，需 5m 确认）",
+   "scen": "箱体内参考"
+  }
+ ],
+ "scenarios": [],
+ "trendday": {
+  "score": 2.5,
+  "level": "中",
+  "direction": "上",
+  "gap_pct": 0.43,
+  "groups": {
+   "跳空与位置": {
+    "score": 1.5,
+    "cap": "≤2",
+    "items": [
+     "纳指 盘前跳空 +0.43%（+1）",
+     "盘前在前日 VWAP 657.92 上方 0.47%（同向，+0.5）"
+    ]
+   },
+   "全市场广度": {
+    "score": 1.0,
+    "cap": "−2…+1.5",
+    "items": [
+     "小盘 RTY 期货 +0.28% 同向跟随（+0.5）",
+     "IWM−纳指 +0.05pp（盘前，信息）",
+     "等权−市值加权（RSP 对照）-0.02pp（0）",
+     "ES +0.30% vs NQ +0.33%（同步，+0.5）",
+     "主题内部（仅参考，不计分）：半导体均值 +0.67%，AI+Mag7 18 只中 67% 同向"
+    ]
+   },
+   "风险偏好": {
+    "score": 0.0,
+    "cap": "−2…+2",
+    "items": [
+     "HYG/IEF 盘前无报价（信用 n/a）",
+     "防御板块 XLV +0.23%/XLP -0.22%/XLU +0.30%（0）",
+     "XLF +0.32%（参考）"
+    ]
+   },
+   "跳空归因": {
+    "score": 0.0,
+    "cap": "0 或 −1.5",
+    "items": [
+     "最大贡献 AVGO +0.07pp（17% 的跳空，分散，0）",
+     "前十大权重贡献合计 +0.11pp：AVGO +0.07pp、AMZN +0.07pp、MU +0.02pp、AMD +0.02pp（权重为近似市值权重，2026-10-29）"
+    ]
+   },
+   "事件悬置": {
+    "score": 0.0,
+    "cap": "−1…+0.5",
+    "items": [
+     "无（0）"
+    ]
+   }
+  },
+  "regime_state": "普涨",
+  "regime_reason": "纳指 +0.43%，RTY 期货 +0.28%，防御均 +0.10%，VIX n/a，VIX/VIX3M n/a，AVGO 占跳空 17%：小盘同向跟涨、非单一权重股驱动",
+  "ts": "2026-12-01 05:11 ET run",
+  "gap_attribution": {
+   "top": "AVGO",
+   "top_pp": 0.071,
+   "share": 0.17,
+   "topN_sum_pp": 0.109,
+   "contrib": {
+    "AVGO": 0.071,
+    "AMZN": 0.067,
+    "MU": 0.023,
+    "AMD": 0.022,
+    "GOOGL": 0.012,
+    "NVDA": 0.01,
+    "META": -0.001,
+    "SPCX": -0.014,
+    "WMT": -0.016,
+    "TSLA": -0.017,
+    "MSFT": -0.022,
+    "AAPL": -0.026
+   }
+  },
+  "thresholds": {
+   "高": 3.5,
+   "中": 2.0
+  }
+ },
+ "backdrop": {
+  "QQQ": "11-23 以来在 607.74–661.76 区间运行（5 个交易日，宽 54.0 点 ≈ 2.4×ATR），中点 634.75；高点 657.53 → 661.76；阳线日均量 55.9M vs 阴线日 71.5M；前收 658.15 位于箱体上半区（距中点 +3.69%）。",
+  "GC": "11-20 以来在 3425.20–3731.30 区间运行（6 个交易日，宽 306.1 点 ≈ 2.5×ATR），中点 3578.25；高点 3691.00 → 3731.30；阳线日均量 0.2M vs 阴线日 0.2M；前收 3665.80 位于箱体上半区（距中点 +2.45%）。"
+ },
+ "ref": {
+  "QQQ": {
+   "ref": 660.99,
+   "buf": 0.66
+  },
+  "GC": {
+   "ref": 3672.8,
+   "buf": 3.67
+  }
+ },
+ "rules": {
+  "confirm": "5 分钟 K 线收盘越过价位，或越过 0.1% 缓冲；单根 1 分钟刺穿不算",
+  "open_window": "09:30–09:40 ET 的 K 线不作为剧本触发；触发需突破后下一根 5m 同向收盘，或突破后回踩不破",
+  "stars": "★★★ 需要 ≥2 种不同来源类型（结构/期权/枢轴/盘前）叠加"
+ },
+ "nq_conversion": {
+  "ratio": 41.1768,
+  "nq_prior_settle": 27100.5,
+  "proxy_prior_close": 658.15,
+  "session_date": "2026-11-30",
+  "method": "prior_settle_div_official_close",
+  "note": "前一交易日 /NQ 结算价（Yahoo NQ=F chartPreviousClose）÷ 现货代理常规时段官方收盘价（日线收盘 = 收盘竞价价）"
+ },
+ "catalyst_stocks": [
+  {
+   "ticker": "MSTR",
+   "rank": 1,
+   "score": null,
+   "score_note": "no invented precision",
+   "catalyst": "MSCI November 2026 index review implemented as of close 2026-11-30; first cash session after reported removal from MSCI Global Investable indexes (MSCI 11-11 release; CoinDesk 11-12; TIKR/Yahoo 06:52 UTC 12-01). BTC overnight bounce. Secondary CCN/Yahoo 07:32 UTC: $71.5M BTC purchase before MSCI exit — company IR not opened this run.",
+   "source": "MSCI 2026-11-11 index review; CoinDesk 2026-11-12; Nasdaq premarket 05:11 ET; CCN/Yahoo 07:32 UTC (single-source on purchase)",
+   "ts_taipei": "2026-12-01T18:30:00+08:00",
+   "gap_pct": 8.18,
+   "rvol_prev": 2.084,
+   "attention": "Financial press / MSCI and BTC headlines; ApeWisdom WSB top 12 this run did not include MSTR (pipeline 12-01)",
+   "level_above": 82.18,
+   "level_below": 77.26,
+   "evidence": "Monday RTH 77.875/82.18/77.26/79.55, -2.54%, gap about -4.59%, volume 51,313,502, RVOL10 2.08. Nasdaq PM 05:11 ET 86.06 (+8.18%), volume 606,051, high 86.88 / low 83.56, still early.",
+   "bias": "first cash day after index implementation plus BTC bounce; not cleaner than the index; passive-flow size is an estimate not observed attribution",
+   "confirm": "RTH accepts above Monday high 82.18 on near-normal volume and does not fully give back the gap under Monday close 79.55",
+   "invalid": "volume break of Monday low 77.26, or acceptance back below 79.55 after the gap"
+  },
+  {
+   "ticker": "MRVL",
+   "rank": 2,
+   "score": null,
+   "score_note": "no invented precision",
+   "catalyst": "FY2027 Q3 earnings due after the cash close today (pipeline earnings_ts ~16:00 ET). Monday already priced a batch of target cuts: Morgan Stanley 300->196 Equal Weight and Cantor 225->200 Neutral on 11-30 (secondary).",
+   "source": "TradingView/pipeline earnings timestamp; Morgan Stanley/Cantor via Benzinga/The Fly/Seoul Economic Daily 2026-12-01 recap",
+   "ts_taipei": "2026-12-01T18:30:00+08:00",
+   "gap_pct": 2.21,
+   "rvol_prev": 1.234,
+   "attention": "Financial press on PT cuts and tonight's print; WSB top 12 this run did not show MRVL",
+   "level_above": 148.23,
+   "level_below": 141.78,
+   "evidence": "Monday RTH 144.70/148.23/141.78/144.93, +3.12%, gap about +2.96%, volume 34,093,957, RVOL10 1.23. TV PM ~148.81 (+2.68%, vol 153,450) / Yahoo PM 148.13 (+2.21%), thin/early; no Nasdaq consolidated high/low this run.",
+   "bias": "event-driven into an unreleased print; PT cuts did not produce a Monday close breakdown; not cleaner than the semiconductor basket",
+   "confirm": "RTH before the print holds above Monday high 148.23 on near-normal volume; the print itself is a later, separate event",
+   "invalid": "volume break of Monday low 141.78 before the print"
+  },
+  {
+   "ticker": "NVDA",
+   "rank": 3,
+   "score": null,
+   "score_note": "no invented precision",
+   "catalyst": "Secondary outlets report Huang closed-door House Foreign Affairs appearance today and a public Senate Banking hearing Thursday; official committee calendar not opened this run. Developer conference reported to have started Monday.",
+   "source": "Yahoo Finance / Reuters secondary premarket wrap; Nasdaq premarket 05:11 ET; TradingView Monday OHLCV",
+   "ts_taipei": "2026-12-01T18:30:00+08:00",
+   "gap_pct": 0.08,
+   "rvol_prev": 0.685,
+   "attention": "ApeWisdom WSB mentions 495 vs 140 prior 24h, rank 1 (pipeline 12-01)",
+   "level_above": 153.467,
+   "level_below": 146.875,
+   "evidence": "Monday RTH 147.32/153.467/146.875/152.55, +1.37%, gap about -2.11%, RVOL10 0.685; reclaimed Friday high 151.98, lagged SOXX +2.86%. Nasdaq PM 05:11 ET last 152.665 (+0.08%), volume 3,694,619, high 158.09 at 05:06:55 ET then faded; Yahoo/TV mid-spike prints ~156.6 not used as the last.",
+   "bias": "company-specific calendar plus already-observed reclaim and PM fade; not cleaner than the index",
+   "confirm": "RTH accepts above Monday high 153.467, or alternatively accepts below Monday low 146.875, on near-normal volume",
+   "invalid": "close back below Friday high 151.98 and stays there, or a volume break of 146.875"
+  }
+ ]
+}

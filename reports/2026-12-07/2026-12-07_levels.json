@@ -1,0 +1,283 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "stage": "final",
+  "generated_et": "2026-12-07 05:15:00 ET",
+  "generated_taipei": "2026-12-07 18:15:00 Asia/Taipei",
+  "scenarios": [],
+  "scope": [
+    "ES",
+    "SPY",
+    "SPX",
+    "GC",
+    "CL",
+    "BTC_SPOT",
+    "BTC_FUT"
+  ],
+  "notes": {
+    "method": "Evidence levels only: prior-session OHLC, overnight session extremes, cash gaps. No score, stars, path scenarios, or unmeasured probabilities.",
+    "tv_source": "User TradingView MCP was not used as the primary live source this run (quota conservation). Live futures quotes are from the TradingView public scanner (futures update_mode delayed_streaming_600, about 10 minutes delayed) around 05:11 ET, crossed with Yahoo futures quotes around 04:58 ET and Nasdaq SPY premarket at 05:08 ET. This is not a logged-in MCP refresh.",
+    "settlement": "CME official settlement page not opened as a primary document. For /ES, settlement 7305.00 is Yahoo daily close matching published settlement mentions and CME prior-settlement references. For /GC, Feb contract settlement 3783.3 matches published GCG27 settlement (+12.40). For /CL, Jan contract settlement 83.15 matches Newsquawk/FinancialJuice. Friday ES/GC/CL daily volume fields appear stale (same prints as Thursday) and are not treated as verified session volume.",
+    "yields": "FRED DGS10/DFII10 still only through 2026-12-03 (5.08% / 2.95%). Official Friday values are from the Treasury par yield and real yield archive CSVs through 2026-12-04: 10Y 5.01%, 10Y real 2.90%. Live 10Y is TVC:US10Y (not official) when cited.",
+    "bitcoin": "Live and session reference is BINANCE:BTCUSDT spot (user preference from 2026-12-02 evening), via TradingView public scanner (streaming). Binance.com REST was geo-blocked on this host; hourly timestamps and the Saturday low were cross-checked on Binance.US and labeled as a different venue. Bitstamp BTCUSD and CME BTC1!/BTCZ26 are labeled separately and not mixed with the USDT spot points.",
+    "gold_roll": "Front/active month remains COMEX GCG27 (Feb 27, expiration field 2027-02-24). Do not mix with still-quoted GCZ26 (Dec 26), which had only 19 contracts on the scanner at the cutoff."
+  },
+  "symbols": {
+    "ES": {
+      "display": "/ES",
+      "tv": "CME_MINI:ES1!",
+      "yahoo": "ES=F",
+      "contract": "ESZ26",
+      "contract_name": "E-mini S&P 500 Dec 26",
+      "expire_field": "2026-12-18",
+      "session": "CME Globex typically 18:00-17:00 ET",
+      "update_mode": "yahoo_quote_plus_tv_scanner_delayed_streaming_600",
+      "live_source": "TV public scanner delayed_streaming_600 ~2026-12-07T05:11 ET; Yahoo ES=F ~2026-12-07T04:58 ET",
+      "prior_session_date": "2026-12-04",
+      "prior_open": 7413.5,
+      "prior_high": 7420.25,
+      "prior_low": 7278.25,
+      "settlement_basis": 7305,
+      "settlement_basis_note": "Yahoo daily close matching published settlement 7305.00; not a separately opened official CME settlement page. Friday daily volume field appears stale and is omitted.",
+      "prior_change_pts": -110.5,
+      "prior_change_pct": -1.49,
+      "nfp_hour_0800_et": {
+        "open": 7376,
+        "high": 7396.25,
+        "low": 7359.25,
+        "close": 7361.5,
+        "volume": 59675,
+        "source": "Yahoo ES=F 1h"
+      },
+      "cash_open_hour_0900_et": {
+        "open": 7361.5,
+        "high": 7384.75,
+        "low": 7326.25,
+        "close": 7344.25,
+        "volume": 230226,
+        "source": "Yahoo ES=F 1h"
+      },
+      "michigan_hour_1000_et": {
+        "open": 7344.5,
+        "high": 7347.5,
+        "low": 7310.5,
+        "close": 7321,
+        "volume": 311932,
+        "source": "Yahoo ES=F 1h"
+      },
+      "session_open": 7300,
+      "session_open_first_hour": 7309.5,
+      "session_high": 7331,
+      "session_low": 7264,
+      "session_low_hour_et": "2026-12-06T20:00:00-05:00",
+      "last": 7305.75,
+      "last_yahoo": 7308.75,
+      "chg_vs_settlement_basis": 0.75,
+      "chg_pct_vs_settlement_basis": 0.0102669,
+      "session_incomplete": true,
+      "basis_vs_spx_close_pts": 7.93
+    },
+    "SPY": {
+      "display": "SPY",
+      "tv": "AMEX:SPY",
+      "nasdaq": "SPY",
+      "session": "RTH 09:30-16:00 ET; premarket Nasdaq consolidated",
+      "prior_session_date": "2026-12-04",
+      "prior_open": 734.11,
+      "prior_high": 736.2,
+      "prior_low": 725.665,
+      "prior_close": 728.08,
+      "prior_volume_nasdaq_hist": 54081270,
+      "prior_change_pts": -11.1,
+      "prior_change_pct": -1.5017,
+      "nasdaq_info_1600_et_last": 728.14,
+      "nasdaq_info_1600_note": "Closed at Dec 4, 2026 4:00 PM ET last 728.14 vs daily close 728.08; daily close is the RTH primary source",
+      "rvol_mean_window": "10 full sessions 2026-11-18..12-03 excluding 11-27 early close",
+      "rvol_mean_volume": 67897939,
+      "rvol_tv": 0.797,
+      "rvol_tag": "缩量",
+      "clv": 0.229,
+      "gap_vs_2026_12_03_close": {
+        "from_close": 739.18,
+        "open": 734.11,
+        "prior_high": 736.2,
+        "remaining": 2.98,
+        "filled": false,
+        "status": "still open in RTH"
+      },
+      "filled_gap_vs_2026_11_30_close": {
+        "from_close": 732.92,
+        "prior_low": 725.665,
+        "status": "filled in Friday RTH"
+      },
+      "filled_gap_vs_2026_11_27_close": {
+        "from_close": 728.32,
+        "prior_low": 725.665,
+        "status": "filled in Friday RTH"
+      },
+      "premarket": {
+        "source": "Nasdaq consolidated extended-trading",
+        "updated": "Data last updated Dec 7, 2026 05:08 AM ET.",
+        "last": 728.96,
+        "change_pct": 0.12,
+        "volume": 120186,
+        "high": 729.86,
+        "high_time": "04:24:57 AM ET",
+        "low": 725.06,
+        "low_time": "12:55:34 AM ET",
+        "info_page_last": 727.9992,
+        "info_page_change_pct": -0.01,
+        "info_page_volume": 271152,
+        "info_page_updated": "Dec 7, 2026 5:07 AM ET"
+      }
+    },
+    "SPX": {
+      "display": "SPX",
+      "tv": "SP:SPX",
+      "yahoo": "^GSPC",
+      "session": "RTH cash index 09:30-16:00 ET; no directly traded volume",
+      "prior_session_date": "2026-12-04",
+      "prior_open": 7351.69,
+      "prior_high": 7372.14,
+      "prior_low": 7269.2,
+      "prior_close": 7297.07,
+      "prior_change_pts": -108.91,
+      "prior_change_pct": -1.4706,
+      "source_note": "TV scanner, Yahoo ^GSPC, Reuters and AP recap agree on the 7297.07 close"
+    },
+    "GC": {
+      "display": "/GC",
+      "tv": "COMEX:GC1!",
+      "yahoo": "GC=F",
+      "contract": "GCG27",
+      "contract_name": "Gold Feb 27",
+      "expire_field": "2027-02-24",
+      "session": "COMEX typically 18:00-17:00 ET",
+      "prior_session_date": "2026-12-04",
+      "prior_open": 3759.1,
+      "prior_high": 3821.8,
+      "prior_low": 3653.6,
+      "settlement_basis": 3783.3,
+      "prior_change_pts": 12.4,
+      "prior_change_pct": 0.3288,
+      "nfp_hour_0800_et": {
+        "open": 3672.3,
+        "high": 3739.5,
+        "low": 3654.1,
+        "close": 3731.9,
+        "source": "Yahoo GC=F 1h"
+      },
+      "session_open": 3825.6,
+      "session_open_first_hour": 3820.8,
+      "session_high": 3847.8,
+      "session_low": 3778,
+      "last": 3804,
+      "last_yahoo": 3800.4,
+      "chg_vs_settlement_basis": 20.7,
+      "chg_pct_vs_settlement_basis": 0.5471,
+      "session_incomplete": true,
+      "do_not_mix": {
+        "contract": "GCZ26",
+        "last_tv": 3783,
+        "scanner_volume": 19
+      }
+    },
+    "CL": {
+      "display": "/CL",
+      "tv": "NYMEX:CL1!",
+      "yahoo": "CL=F",
+      "contract": "CLF27",
+      "contract_name": "Crude Oil Jan 27",
+      "expire_field": "2026-12-21",
+      "session": "NYMEX typically 18:00-17:00 ET",
+      "prior_session_date": "2026-12-04",
+      "prior_open": 84.39,
+      "prior_high": 84.58,
+      "prior_low": 81.65,
+      "settlement_basis": 83.15,
+      "prior_change_pts": -1.21,
+      "prior_change_pct": -1.434,
+      "session_open": 83.37,
+      "session_open_first_hour": 82.9,
+      "session_high": 84.86,
+      "session_low": 82.83,
+      "last": 83.88,
+      "chg_vs_settlement_basis": 0.73,
+      "chg_pct_vs_settlement_basis": 0.8779,
+      "session_incomplete": true
+    },
+    "BTC_SPOT": {
+      "display": "BTCUSDT",
+      "tv": "BINANCE:BTCUSDT",
+      "venue": "Binance.com USDT spot",
+      "session": "UTC daily bar starting 19:00 ET prior calendar day",
+      "prior_utc_date": "2026-12-06",
+      "prior_utc_close_tv_implied": 46440.2,
+      "session_open": 46428.48,
+      "session_high": 48766.96,
+      "session_low": 45867.57,
+      "last": 47957.47,
+      "session_incomplete": true,
+      "hourly_cross_venue": "Binance.US used only for hour timestamps and the Saturday low; not mixed with Binance.com prints",
+      "binance_us_saturday_0800_et_low": 40842.81,
+      "bitstamp_btcusd_last": 47989.62,
+      "bitstamp_note": "Labeled separately; not mixed with BTCUSDT"
+    },
+    "BTC_FUT": {
+      "display": "CME BTC",
+      "tv": "CME:BTC1!",
+      "yahoo": "BTC=F",
+      "contract": "BTCZ26",
+      "expire_field": "2026-12-24",
+      "last_tv": 48265,
+      "session_open": 48190,
+      "session_high": 48885,
+      "session_low": 41000,
+      "session_incomplete": true,
+      "note": "Not mixed with BTCUSDT spot points. Scanner low 41000 is a futures print, not the spot book."
+    },
+    "drivers": {
+      "DXY": {
+        "tv": "TVC:DXY",
+        "last": 104.701,
+        "friday_yahoo_close": 104.9,
+        "session_open": 104.945,
+        "session_high": 105.056,
+        "session_low": 104.667
+      },
+      "US10Y_official_treasury": {
+        "date": "2026-12-04",
+        "value": 5.01,
+        "prior_2026_12_03": 5.08,
+        "prior_2026_12_02": 5.07,
+        "prior_2026_11_30": 4.93,
+        "source": "Treasury daily par yield curve archive CSV"
+      },
+      "US10Y_real_official_treasury": {
+        "date": "2026-12-04",
+        "value": 2.9,
+        "prior_2026_12_03": 2.95,
+        "prior_2026_12_02": 2.91,
+        "prior_2026_11_30": 2.78,
+        "source": "Treasury real yield curve archive CSV; FRED DFII10 only through 2026-12-03 (2.95)"
+      },
+      "US10Y_live_tvc": {
+        "last": 5.028,
+        "note": "not official"
+      },
+      "TNX_fri_close": {
+        "value": 5.022,
+        "note": "CBOE TNX Friday, not Treasury official"
+      },
+      "VIX": {
+        "official_close_2026_12_04": 21.67,
+        "overnight_cboe_vix_0511_et": 21.79
+      },
+      "HG": {
+        "tv": "COMEX:HG1!",
+        "last": 5.6245,
+        "implied_prev": 5.6555
+      }
+    }
+  }
+}

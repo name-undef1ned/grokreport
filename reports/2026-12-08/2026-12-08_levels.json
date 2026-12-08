@@ -1,0 +1,289 @@
+{
+ "version": 2,
+ "date": "2026-12-08",
+ "stage": "final",
+ "generated_et": "2026-12-08 05:15:00 ET",
+ "generated_taipei": "2026-12-08 18:15:00 Asia/Taipei",
+ "scenarios": [],
+ "scope": [
+  "NIKKEI",
+  "CHINA_SHCOMP",
+  "CHINA_CSI300",
+  "HSI",
+  "KOSPI",
+  "KOSDAQ",
+  "ES",
+  "SPY",
+  "SPX",
+  "GC",
+  "CL",
+  "BTC_SPOT",
+  "BTC_FUT",
+  "SEMIS_AI",
+  "FLOWS"
+ ],
+ "notes": {
+  "scope_change": "2026-12-08 t121u+t122u: event-line-first; per-market 主趋势/短线时间/情绪; crude /CL mandatory; optional end-list of one-way ideas incl. stocks; no chart technical analysis.",
+  "live_sources": "TradingView public scanner (futures delayed_streaming_600 ~10m), Yahoo chart API daily/1h/5m, Nasdaq quote info (premarket) and economic/earnings calendars, Binance data-api (BTCUSDT spot), US Treasury yield curve CSVs through 2026-12-07, X squawk accounts (DeItaone, FirstSquawk, financialjuice, LiveSquawk), Google News RSS.",
+  "settlement": "CME official settlement page not opened. Futures prior-session values are Yahoo daily closes for the 12-07 session; /CL 14:30 ET settlement-window 5m close ~81.45 differs from Yahoo daily close 81.59 and is listed separately.",
+  "asia_dates": "Asia daily bars are timestamped at local open (Yahoo shows prior-evening ET); local session dates used in text: latest Asia bar = Tue 2026-12-08.",
+  "yields": "Treasury official 2026-12-07: 10Y nominal 5.01%, 10Y real 2.89%. FRED DFII10 only through 2026-12-04 (2.90%). TVC:US10Y 5.014% intraday.",
+  "cpi_consensus_conflict": "Nasdaq calendar (query shifted +1 day): core CPI YoY consensus 2.9%, headline YoY 3.7%. Prior reports carried core YoY 2.7%, headline 3.9%. Both listed.",
+  "bitcoin": "BTCUSDT spot via data-api.binance.vision daily/1h; TV BINANCE:BTCUSDT cross-check. Bitstamp and CME BTC futures listed separately."
+ },
+ "symbols": {
+  "NIKKEI": {
+   "tv": "TVC:NI225",
+   "session_date": "2026-12-08",
+   "close": 60012.33,
+   "change_pts": 388.97,
+   "change_pct": 0.652,
+   "open": 59080.78,
+   "high": 60012.33,
+   "low": 58608.7,
+   "prior_close_2026_12_07": 59623.36,
+   "prior_close_2026_12_04": 59944.73,
+   "prior_close_2026_12_03": 61609.9
+  },
+  "CHINA_SHCOMP": {
+   "tv": "SSE:000001",
+   "session_date": "2026-12-08",
+   "close": 3639.59,
+   "change_pct": 1.082,
+   "prior_close_2026_12_07": 3600.62,
+   "prior_close_2026_12_04": 3618.69,
+   "prior_close_2026_12_02": 3667.75
+  },
+  "CHINA_CSI300": {
+   "tv": "SSE:000300",
+   "session_date": "2026-12-08",
+   "close": 4013.84,
+   "change_pts": 19.73,
+   "change_pct": 0.494
+  },
+  "HSI": {
+   "tv": "TVC:HSI",
+   "session_date": "2026-12-08",
+   "close": 22552.78,
+   "change_pts": 200.92,
+   "change_pct": 0.899,
+   "prior_close_2026_12_07": 22351.86
+  },
+  "KOSPI": {
+   "tv": "KRX:KOSPI",
+   "session_date": "2026-12-08",
+   "close": 5328.41,
+   "change_pts": 104.47,
+   "change_pct": 2,
+   "open": 5113.64,
+   "prior_close_2026_12_07": 5223.94,
+   "prior_close_2026_12_03": 5518.27
+  },
+  "KOSDAQ": {
+   "tv": "KRX:KOSDAQ",
+   "session_date": "2026-12-08",
+   "close": 729.53,
+   "change_pct": 3.147,
+   "prior_close_2026_12_07": 707.27
+  },
+  "ES": {
+   "display": "/ES",
+   "tv": "CME_MINI:ES1!",
+   "contract": "ESZ26",
+   "prior_session_date": "2026-12-07",
+   "prior_daily_close": 7231.25,
+   "prior_change_pct": -1.01,
+   "friday_2026_12_04_close": 7305,
+   "overnight_session_start": "2026-12-07 18:00 ET",
+   "overnight_high": 7273.25,
+   "overnight_low": 7212.25,
+   "last_tv": 7257.25,
+   "last_yahoo": 7256.75,
+   "chg_vs_prior_daily_close": 26,
+   "chg_pct": 0.36,
+   "session_incomplete": true
+  },
+  "SPY": {
+   "prior_session_date": "2026-12-07",
+   "open": 724.86,
+   "high": 725.64,
+   "low": 718.92,
+   "close": 721.14,
+   "change_pct": -0.953,
+   "volume_nasdaq": 40041230,
+   "premarket": {
+    "source": "Nasdaq info primaryData",
+    "time": "2026-12-08 05:11 ET",
+    "last": 723.451,
+    "change_pct": 0.32
+   }
+  },
+  "SPX": {
+   "prior_session_date": "2026-12-07",
+   "close": 7222.54,
+   "change_pts": -74.53,
+   "change_pct": -1.021
+  },
+  "GC": {
+   "display": "/GC",
+   "tv": "COMEX:GC1!",
+   "contract": "GCG27",
+   "prior_session_date": "2026-12-07",
+   "prior_daily_close": 3784.8,
+   "prior_change_pct": 0.04,
+   "overnight_high": 3820.9,
+   "overnight_low": 3786.6,
+   "last_tv": 3806.8,
+   "chg_vs_prior_daily_close": 22,
+   "chg_pct": 0.581,
+   "session_incomplete": true
+  },
+  "CL": {
+   "display": "/CL",
+   "tv": "NYMEX:CL1!",
+   "contract": "CLF27",
+   "prior_session_date": "2026-12-07",
+   "prior_daily_close": 81.59,
+   "prior_change_pct": -1.88,
+   "settlement_window_1430_et_5m_close": 81.45,
+   "overnight_high": 82.39,
+   "overnight_low": 80.8,
+   "last_tv": 81.9,
+   "chg_vs_prior_daily_close": 0.31,
+   "chg_pct": 0.38,
+   "session_incomplete": true
+  },
+  "BTC_SPOT": {
+   "display": "BTCUSDT",
+   "venue": "Binance.com spot (data-api.binance.vision)",
+   "utc_close_2026_12_05": 43078.71,
+   "utc_close_2026_12_06": 46428.74,
+   "utc_close_2026_12_07": 47428.06,
+   "current_utc_day_high": 48058.13,
+   "current_utc_day_low": 46550.5,
+   "last_binance": 47492.94,
+   "last_tv": 47476.52,
+   "session_incomplete": true
+  },
+  "BTC_FUT": {
+   "tv": "CME:BTC1!",
+   "last_tv": 47640,
+   "change_pct": -0.408,
+   "note": "not mixed with BTCUSDT"
+  },
+  "SEMIS_AI": {
+   "SOX_close_2026_12_07": 8991.85,
+   "SOX_change_pct": -3.959,
+   "SMH_close_2026_12_07": 423.32,
+   "SMH_change_pct": -3.96,
+   "SMH_premarket_nasdaq_0511_et": 429.51,
+   "SMH_premarket_pct": 1.46,
+   "NVDA_close_2026_12_07": 130.87,
+   "NVDA_change_pct": -5.72,
+   "NVDA_premarket_nasdaq_0512_et": 132.7,
+   "NVDA_premarket_pct": 1.4
+  },
+  "drivers": {
+   "VIX_close_2026_12_07": 23.26,
+   "VIX_overnight": 22.21,
+   "DXY_tv": 104.813,
+   "US10Y_official_2026_12_07": 5.01,
+   "US10Y_real_official_2026_12_07": 2.89,
+   "US10Y_tv_intraday": 5.014,
+   "BRENT_tv": 90.07
+  }
+ },
+ "events": [
+  {
+   "date": "2026-12-07",
+   "time_et": "13:00",
+   "time_taipei": "02:00+1",
+   "event": "3Y note auction $58bn",
+   "result": "high yield 4.819% (prev 4.627%), stop-through 0.8bp, bid-to-cover 2.74 (prev 2.53), indirect 70.2%",
+   "status": "printed"
+  },
+  {
+   "date": "2026-12-08",
+   "time_et": "06:00",
+   "time_taipei": "19:00",
+   "event": "NFIB small business optimism",
+   "consensus": 98,
+   "previous": 97.8,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-08",
+   "time_et": "13:00",
+   "time_taipei": "02:00+1",
+   "event": "10Y note reopening auction",
+   "previous_high_yield": 5.02,
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-08",
+   "time_et": "16:30",
+   "time_taipei": "05:30+1",
+   "event": "API crude stocks",
+   "previous": "-1.191M",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-09",
+   "time_et": "10:30",
+   "time_taipei": "23:30",
+   "event": "EIA crude stocks",
+   "previous": "+3.288M",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-09",
+   "time_et": "14:00",
+   "time_taipei": "03:00+1",
+   "event": "FOMC decision + SEP (presser ~14:30 ET)",
+   "consensus": "4.25% (Nasdaq calendar)",
+   "previous": "4.00% (Nasdaq calendar)",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-09",
+   "time_et": "AMC",
+   "event": "Broadcom earnings; Nvidia 10-Q filing deadline",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "time_et": "08:30",
+   "time_taipei": "21:30",
+   "event": "CPI / core CPI (Nov)",
+   "consensus": "core MoM 0.2%, core YoY 2.9%, headline YoY 3.7% (Nasdaq)",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "time_et": "13:00",
+   "time_taipei": "02:00+1",
+   "event": "30Y bond reopening; Costco AMC",
+   "status": "pending"
+  }
+ ],
+ "one_way_candidates": [
+  {
+   "name": "/CL CLF27",
+   "why": "three straight lower daily closes since 12-02; surplus narrative outweighs Hormuz risk",
+   "timing": "API 12-08 16:30 ET, EIA 12-09 10:30 ET",
+   "missing": "inventory actuals; overnight small rebound from 80.80"
+  },
+  {
+   "name": "NVDA",
+   "why": "12-04 -7.81%, 12-07 -5.72%; delayed 10-Q with material internal-control weakness, congressional testimony",
+   "timing": "12-09 10-Q deadline; Broadcom AMC same day",
+   "missing": "premarket +1.40% rebound; filing timing unknown"
+  },
+  {
+   "name": "TSLA",
+   "why": "12-07 -10.4% after Tesla-SpaceX merger talks collapse",
+   "timing": "no dated catalyst; FOMC 12-09",
+   "missing": "no follow-up company statement; thin premarket"
+  }
+ ]
+}

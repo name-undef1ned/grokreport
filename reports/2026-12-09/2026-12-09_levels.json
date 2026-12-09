@@ -1,0 +1,230 @@
+{
+ "version": 2,
+ "date": "2026-12-09",
+ "stage": "final",
+ "generated_beijing": "2026-12-09 18:10 北京时间",
+ "scenarios": [],
+ "scope": [
+  "NIKKEI",
+  "CHINA_SHCOMP",
+  "CHINA_CSI300",
+  "HSI",
+  "KOSPI",
+  "KOSDAQ",
+  "ES",
+  "SPY",
+  "SPX",
+  "GC",
+  "CL",
+  "BTC_SPOT",
+  "SEMIS_AI",
+  "FLOWS"
+ ],
+ "notes": {
+  "scope_change": "2026-12-09 t126u-t128u: event-line spine + autonomous per-asset mode reads (today / this week / possible shift, labeled 推测); user-facing times 北京时间 only; /CL mandatory with API/EIA flagged; no chart-setup TA.",
+  "live_sources": "TradingView public scanner (futures delayed ~10m), Yahoo chart API, Nasdaq quote info (premarket) and economic/earnings calendars, Binance data-api (BTCUSDT spot), US Treasury yield curve CSVs through 2026-12-08, Google News RSS, ApeWisdom.",
+  "calendar_shift": "Nasdaq economic calendar query date is one day after the actual event date; corrected.",
+  "cpi_consensus_conflict": "Nasdaq calendar core CPI YoY 2.9%, headline 3.7%; earlier reports carried 2.7% / 3.9%. Both listed."
+ },
+ "symbols": {
+  "NIKKEI": {
+   "session_date": "2026-12-09",
+   "close": 59354.99,
+   "change_pts": -657.34,
+   "change_pct": -1.095,
+   "prior_close_2026_12_08": 60012.33
+  },
+  "CHINA_SHCOMP": {
+   "session_date": "2026-12-09",
+   "close": 3635.07,
+   "change_pct": -0.124,
+   "prior_close_2026_12_08": 3639.59
+  },
+  "CHINA_CSI300": {
+   "session_date": "2026-12-09",
+   "close": 3995.85,
+   "change_pct": -0.448,
+   "prior_close_2026_12_08": 4013.84
+  },
+  "HSI": {
+   "session_date": "2026-12-09",
+   "close": 22443.29,
+   "change_pct": -0.485,
+   "prior_close_2026_12_08": 22552.78
+  },
+  "KOSPI": {
+   "session_date": "2026-12-09",
+   "close": 5260.88,
+   "change_pct": -1.267,
+   "prior_close_2026_12_08": 5328.41
+  },
+  "KOSDAQ": {
+   "session_date": "2026-12-09",
+   "close": 724.63,
+   "change_pct": -0.672,
+   "prior_close_2026_12_08": 729.53
+  },
+  "ES": {
+   "display": "/ES",
+   "contract": "ESZ26",
+   "prior_session_date": "2026-12-08",
+   "prior_daily_close": 7261.5,
+   "prior_change_pct": 0.42,
+   "new_session_high": 7253.5,
+   "new_session_low": 7212,
+   "last_tv": 7218.5,
+   "chg_pct": -0.592,
+   "session_incomplete": true
+  },
+  "SPY": {
+   "prior_session_date": "2026-12-08",
+   "close": 724.36,
+   "change_pct": 0.447,
+   "premarket": {
+    "source": "Nasdaq",
+    "time": "2026-12-09 18:09 北京时间",
+    "last": 720.07,
+    "change_pct": -0.59
+   }
+  },
+  "SPX": {
+   "prior_session_date": "2026-12-08",
+   "close": 7257.08,
+   "change_pts": 34.54,
+   "change_pct": 0.478
+  },
+  "GC": {
+   "display": "/GC",
+   "contract": "GCG27",
+   "prior_session_date": "2026-12-08",
+   "prior_daily_close": 3797.1,
+   "prior_change_pct": 0.32,
+   "new_session_high": 3809.3,
+   "new_session_low": 3760.5,
+   "last_tv": 3807.3,
+   "chg_pct": 0.269,
+   "session_incomplete": true
+  },
+  "CL": {
+   "display": "/CL",
+   "contract": "CLF27",
+   "prior_session_date": "2026-12-08",
+   "prior_daily_close": 82.29,
+   "prior_change_pct": 0.86,
+   "new_session_high": 82.94,
+   "new_session_low": 81.87,
+   "last_tv": 82.1,
+   "chg_pct": -0.231,
+   "session_incomplete": true
+  },
+  "BTC_SPOT": {
+   "display": "BTCUSDT",
+   "venue": "Binance spot (data-api.binance.vision)",
+   "utc_close_2026_12_05": 43078.71,
+   "utc_close_2026_12_08": 47328.08,
+   "current_utc_day_high": 48633,
+   "current_utc_day_low": 46830.64,
+   "last_binance": 48535.95,
+   "last_tv": 48480.29,
+   "session_incomplete": true
+  },
+  "SEMIS_AI": {
+   "SOX_close_2026_12_08": 8933.82,
+   "SOX_change_pct": -0.645,
+   "SMH_close_2026_12_08": 422.91,
+   "SMH_premarket_pct": -1.44,
+   "NVDA_close_2026_12_08": 129.86,
+   "NVDA_change_pct": -0.77,
+   "NVDA_premarket_pct": -1.4,
+   "AVGO_premarket_pct": -1.93
+  },
+  "drivers": {
+   "VIX_close_2026_12_08": 21.83,
+   "VIX_latest": 23.09,
+   "DXY_latest": 104.76,
+   "US10Y_official_2026_12_08": 5.01,
+   "US10Y_real_official_2026_12_08": 2.88
+  }
+ },
+ "events": [
+  {
+   "time_beijing": "2026-12-08 19:00",
+   "event": "NFIB",
+   "actual": 95.2,
+   "consensus": 98,
+   "previous": 97.8,
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-09 02:00",
+   "event": "10Y auction $39bn",
+   "result": "high yield 4.977% (prev 5.020%), bid-to-cover 2.64, stop-through",
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-09 05:30",
+   "event": "API crude stocks (/CL key catalyst)",
+   "actual": "+2.231M",
+   "consensus": "+1.500M",
+   "previous": "-1.191M",
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-09 09:30",
+   "event": "China CPI YoY Nov",
+   "actual": "0.6%",
+   "consensus": "0.6%",
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-09 23:30",
+   "event": "EIA crude stocks (/CL key catalyst)",
+   "consensus": "+1.500M",
+   "previous": "+3.288M",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-10 03:00",
+   "event": "FOMC decision + SEP",
+   "consensus": "4.25%",
+   "previous": "4.00%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-10 early morning",
+   "event": "Broadcom, Adobe earnings (after US close); Nvidia 10-Q deadline 12-09",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-10 21:30",
+   "event": "CPI Nov",
+   "consensus": "core MoM 0.2%, core YoY 2.9%, headline YoY 3.7% (Nasdaq)",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-11 02:00",
+   "event": "30Y reopening; Costco after US close 12-10",
+   "status": "pending"
+  }
+ ],
+ "one_way_candidates": [
+  {
+   "symbol": "NVDA / semis",
+   "direction": "down (continuation)",
+   "mode": "领导股背离 + 硬性治理催化",
+   "missing": "10-Q content/timing; Broadcom guidance"
+  },
+  {
+   "symbol": "/CL",
+   "direction": "down (weak evidence)",
+   "mode": "过剩叙事 vs 航运风险；API build, price only -0.22%",
+   "missing": "EIA actual"
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "mode": "company-level hard catalyst continuation",
+   "missing": "new company announcement"
+  }
+ ]
+}

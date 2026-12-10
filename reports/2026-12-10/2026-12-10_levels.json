@@ -1,0 +1,256 @@
+{
+ "version": 2,
+ "date": "2026-12-10",
+ "stage": "final",
+ "generated_beijing": "2026-12-10 18:15 北京时间",
+ "scenarios": [],
+ "scope": [
+  "NIKKEI",
+  "CHINA_SHCOMP",
+  "CHINA_CSI300",
+  "HSI",
+  "KOSPI",
+  "KOSDAQ",
+  "ES",
+  "SPY",
+  "SPX",
+  "GC",
+  "CL",
+  "BTC_SPOT",
+  "SEMIS_AI",
+  "FLOWS"
+ ],
+ "notes": {
+  "scope_change": "2026-12-09 t126u-t129u: event-line spine with importance tags 高/中/低 + autonomous per-asset mode reads (today / this week / possible shift, labeled 推测); user-facing times 北京时间 only; /CL mandatory with API/EIA flagged; no chart-setup TA.",
+  "live_sources": "TradingView public scanner (futures delayed ~10m, ~18:11 北京时间), Yahoo chart API, Nasdaq quote info (premarket 18:03-18:09 北京时间) and economic/earnings calendars, Binance data-api (BTCUSDT spot), US Treasury yield curve CSVs through 2026-12-09, Google News RSS.",
+  "calendar_shift": "Nasdaq economic calendar query date is one day after the actual event date; corrected.",
+  "gaps": "FRED DFII10 not retrieved; etfIQ weekly flows failed (301); no verified CFTC positioning."
+ },
+ "symbols": {
+  "NIKKEI": {
+   "session_date": "2026-12-10",
+   "close": 59814.04,
+   "change_pts": 459.05,
+   "change_pct": 0.773,
+   "intraday_high": 60446.61,
+   "prior_close_2026_12_09": 59354.99
+  },
+  "CHINA_SHCOMP": {
+   "session_date": "2026-12-10",
+   "close": 3652.71,
+   "change_pct": 0.485,
+   "prior_close_2026_12_09": 3635.07
+  },
+  "CHINA_CSI300": {
+   "session_date": "2026-12-10",
+   "close": 4016.95,
+   "change_pct": 0.528,
+   "prior_close_2026_12_09": 3995.85
+  },
+  "HSI": {
+   "session_date": "2026-12-10",
+   "close": 22424.43,
+   "change_pct": -0.084,
+   "prior_close_2026_12_09": 22443.29
+  },
+  "KOSPI": {
+   "session_date": "2026-12-10",
+   "close": 5351.09,
+   "change_pct": 1.715,
+   "intraday_high": 5445.97,
+   "prior_close_2026_12_09": 5260.88
+  },
+  "KOSDAQ": {
+   "session_date": "2026-12-10",
+   "close": 733.78,
+   "change_pct": 1.263,
+   "prior_close_2026_12_09": 724.63
+  },
+  "ES": {
+   "display": "/ES",
+   "contract": "ESZ26",
+   "prior_session_date": "2026-12-09",
+   "prior_daily_close": 7264.25,
+   "new_session_high": 7302,
+   "new_session_low": 7169,
+   "last_tv": 7211.75,
+   "chg_pct": -0.723,
+   "session_incomplete": true
+  },
+  "SPY": {
+   "prior_session_date": "2026-12-09",
+   "close_nasdaq": 724.63,
+   "close_yahoo_tv": 724.75,
+   "change_pct": 0.04,
+   "premarket": {
+    "source": "Nasdaq",
+    "time": "2026-12-10 18:09 北京时间",
+    "last": 720.05,
+    "change_pct": -0.65
+   }
+  },
+  "SPX": {
+   "prior_session_date": "2026-12-09",
+   "close": 7258.07,
+   "change_pts": 0.99,
+   "change_pct": 0.014,
+   "intraday_low": 7157.31
+  },
+  "GC": {
+   "display": "/GC",
+   "contract": "GCG27",
+   "prior_session_date": "2026-12-09",
+   "prior_daily_close": 3801.8,
+   "prior_session_high": 3881.2,
+   "new_session_high": 3867.1,
+   "new_session_low": 3776.7,
+   "last_tv": 3782.4,
+   "chg_pct": -0.51,
+   "session_incomplete": true
+  },
+  "CL": {
+   "display": "/CL",
+   "contract": "CLF27",
+   "prior_session_date": "2026-12-09",
+   "prior_daily_close": 82.01,
+   "prior_change_pct": -0.34,
+   "new_session_high": 82.45,
+   "new_session_low": 81.21,
+   "last_tv": 82.43,
+   "chg_pct": 0.512,
+   "session_incomplete": true
+  },
+  "BTC_SPOT": {
+   "display": "BTCUSDT",
+   "venue": "Binance spot (data-api.binance.vision)",
+   "utc_close_2026_12_08": 47328.08,
+   "utc_close_2026_12_09": 50433.05,
+   "current_utc_day_high": 50434.99,
+   "current_utc_day_low": 47505.4,
+   "last_binance": 47917.62,
+   "last_tv": 47916.96,
+   "chg_pct_vs_utc_prev_close": -4.99,
+   "session_incomplete": true
+  },
+  "SEMIS_AI": {
+   "SOX_close_2026_12_09": 9228.14,
+   "SOX_change_pct": 3.29,
+   "SMH_close_2026_12_09": 435.76,
+   "SMH_change_pct": 3.04,
+   "SMH_premarket": 428.94,
+   "SMH_premarket_pct": -1.57,
+   "NVDA_close_2026_12_09_nasdaq": 132.91,
+   "NVDA_change_pct": 2.35,
+   "NVDA_premarket_pct": 0.36,
+   "AVGO_close_2026_12_09": 316.41,
+   "AVGO_change_pct": 1.4,
+   "AVGO_premarket_pct": 0.83,
+   "MU_change_pct": 11.11
+  },
+  "drivers": {
+   "VIX_close_2026_12_09": 20.73,
+   "VIX_latest": 21.55,
+   "DXY_latest": 104.807,
+   "US10Y_official_2026_12_09": 4.92,
+   "US10Y_official_2026_12_08": 5.01,
+   "US10Y_real_official_2026_12_09": 2.81,
+   "US10Y_real_official_2026_12_08": 2.88
+  }
+ },
+ "events": [
+  {
+   "time_beijing": "2026-12-09 23:30",
+   "importance": "中(3)",
+   "event": "EIA crude stocks (/CL key catalyst)",
+   "actual": "+2.360M",
+   "consensus": "+1.500M (Nasdaq); investingLive +1.313M",
+   "previous": "+3.288M",
+   "status": "printed",
+   "reaction": "/CL Wed futures daily close 82.01 (-0.34%)"
+  },
+  {
+   "time_beijing": "2026-12-10 03:00",
+   "importance": "高(5)",
+   "event": "FOMC decision + SEP",
+   "actual": "4.25% (range 4.00-4.25%)",
+   "consensus": "4.25%",
+   "previous": "4.00%",
+   "dots": "1st yr 4.6% (prev 4.1%), 2nd yr 4.1% (prev 3.9%), longer 3.4% (prev 3.2%)",
+   "status": "printed",
+   "reaction": "SPX intraday low 7157.31 then closed 7258.07 (+0.01%); official 10Y 4.92% from 5.01%"
+  },
+  {
+   "time_beijing": "2026-12-10 early morning",
+   "importance": "高(4)",
+   "event": "Broadcom earnings (after US close 12-09)",
+   "result": "Q4 revenue $35.4B; AI semiconductor revenue +245% YoY; FY2027 AI revenue guidance $125B (reported)",
+   "status": "printed",
+   "reaction": "AVGO close +1.40%, premarket +0.83%"
+  },
+  {
+   "time_beijing": "2026-12-10",
+   "importance": "中(3)",
+   "event": "Nvidia delayed 10-Q filed",
+   "result": "material fine warning, possible export-control violations, securities lawsuits (reported)",
+   "status": "printed",
+   "reaction": "NVDA close +2.35%, premarket +0.36% (muted)"
+  },
+  {
+   "time_beijing": "2026-12-10 07:50",
+   "importance": "低(2)",
+   "event": "Japan PPI YoY",
+   "actual": "7.7%",
+   "consensus": "7.1%",
+   "previous": "7.4%",
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-10 21:30",
+   "importance": "高(5)",
+   "event": "CPI Nov",
+   "consensus": "core MoM 0.2%, core YoY 2.9%, headline MoM -0.1%, headline YoY 3.7% (Nasdaq)",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-11 02:00",
+   "importance": "中(3)",
+   "event": "30Y bond auction",
+   "previous": "5.441%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-11 early morning",
+   "importance": "低(2)",
+   "event": "Costco earnings (after US close 12-10)",
+   "consensus": "EPS 4.90",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 05:30",
+   "importance": "中(3)",
+   "event": "API crude stocks (/CL key catalyst)",
+   "previous": "+2.231M",
+   "status": "pending"
+  }
+ ],
+ "one_way_candidates": [
+  {
+   "symbol": "BTCUSDT",
+   "direction": "down",
+   "mode": "50,000 整数位反弹失败 + ETF 流入与价格背离",
+   "missing": "verified futures positioning"
+  },
+  {
+   "symbol": "/ES",
+   "direction": "down (pending CPI)",
+   "mode": "FOMC 后反弹隔夜回吐 + 临近 CPI 待定价",
+   "missing": "CPI actual; Wednesday cash recovered FOMC dip"
+  },
+  {
+   "symbol": "SMH",
+   "direction": "undetermined",
+   "mode": "事件后反弹隔夜回吐，内部分化",
+   "missing": "cash-session confirmation"
+  }
+ ]
+}

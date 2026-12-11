@@ -1,0 +1,255 @@
+{
+ "version": 2,
+ "date": "2026-12-11",
+ "stage": "final",
+ "generated_beijing": "2026-12-11 18:14 北京时间",
+ "scenarios": [],
+ "scope": [
+  "NIKKEI",
+  "CHINA_SHCOMP",
+  "CHINA_CSI300",
+  "HSI",
+  "KOSPI",
+  "KOSDAQ",
+  "ES",
+  "SPY",
+  "SPX",
+  "GC",
+  "CL",
+  "BTC_SPOT",
+  "SEMIS_AI",
+  "FLOWS"
+ ],
+ "notes": {
+  "scope_change": "2026-12-09 t126u-t129u: event-line spine with importance tags 高/中/低 + autonomous per-asset mode reads (today / this week / possible shift, labeled 推测); user-facing times 北京时间 only; /CL mandatory with API/EIA flagged; no chart-setup TA.",
+  "live_sources": "TradingView public scanner (futures delayed ~10m, ~18:12 北京时间), Yahoo chart API, Nasdaq quote info (premarket 18:11 北京时间) and economic/earnings calendars, Binance data-api (BTCUSDT spot), US Treasury yield curve CSVs through 2026-12-10, Google News RSS.",
+  "calendar_shift": "Nasdaq economic calendar query date is one day after the actual event date; corrected. Earnings calendar not shifted.",
+  "gaps": "FRED DFII10 not retrieved; etfIQ weekly flows failed (301); bitcoin ETF outflow amount unverified; BoJ decision exact Beijing time unverified; no verified CFTC positioning."
+ },
+ "symbols": {
+  "NIKKEI": {
+   "session_date": "2026-12-11",
+   "close": 57564.61,
+   "change_pts": -2249.43,
+   "change_pct": -3.761,
+   "intraday_low": 57559.83,
+   "prior_close_2026_12_10": 59814.04,
+   "published_pct_note": "Investing.com reported -3.81%"
+  },
+  "CHINA_SHCOMP": {
+   "session_date": "2026-12-11",
+   "close": 3629.1,
+   "change_pct": -0.646,
+   "prior_close_2026_12_10": 3652.71
+  },
+  "CHINA_CSI300": {
+   "session_date": "2026-12-11",
+   "close": 3989.75,
+   "change_pct": -0.677,
+   "prior_close_2026_12_10": 4016.95
+  },
+  "HSI": {
+   "session_date": "2026-12-11",
+   "close": 22227.41,
+   "change_pct": -0.879,
+   "intraday_low": 21892.99,
+   "prior_close_2026_12_10": 22424.43
+  },
+  "KOSPI": {
+   "session_date": "2026-12-11",
+   "close": 5064.32,
+   "change_pct": -5.359,
+   "intraday_low": 5064.08,
+   "prior_close_2026_12_10": 5351.09
+  },
+  "KOSDAQ": {
+   "session_date": "2026-12-11",
+   "close": 707.88,
+   "change_pct": -3.53,
+   "prior_close_2026_12_10": 733.78
+  },
+  "ES": {
+   "display": "/ES",
+   "contract": "ESZ26",
+   "prior_session_date": "2026-12-10",
+   "prior_daily_close": 7053,
+   "prior_change_pct": -2.91,
+   "new_session_high": 7056.5,
+   "new_session_low": 6990.5,
+   "last_tv": 7020,
+   "chg_pct": -0.468,
+   "session_incomplete": true
+  },
+  "NQ": {
+   "display": "/NQ",
+   "prior_session_date": "2026-12-10",
+   "prior_daily_close": 26015,
+   "last_tv": 25871.75,
+   "chg_pct": -0.551
+  },
+  "SPY": {
+   "prior_session_date": "2026-12-10",
+   "close_yahoo": 703.5,
+   "close_nasdaq": 703.43,
+   "change_pct": -2.93,
+   "premarket": {
+    "source": "Nasdaq",
+    "time": "2026-12-11 18:11 北京时间",
+    "last": 701.95,
+    "change_pct": -0.22
+   }
+  },
+  "SPX": {
+   "prior_session_date": "2026-12-10",
+   "close": 7046.57,
+   "change_pts": -211.5,
+   "change_pct": -2.91,
+   "intraday_low": 7038.67,
+   "intraday_high": 7266.13
+  },
+  "GC": {
+   "display": "/GC",
+   "contract": "GCG27",
+   "prior_session_date": "2026-12-10",
+   "prior_daily_close": 3745.8,
+   "prior_change_pct": -1.47,
+   "new_session_high": 3755.3,
+   "new_session_low": 3662.3,
+   "last_tv": 3751.8,
+   "chg_pct": 0.16,
+   "session_incomplete": true
+  },
+  "CL": {
+   "display": "/CL",
+   "contract": "CLF27",
+   "prior_session_date": "2026-12-10",
+   "prior_daily_close": 81.91,
+   "prior_change_pct": -0.12,
+   "new_session_high": 81.39,
+   "new_session_low": 77.55,
+   "last_tv": 78.16,
+   "chg_pct": -4.578,
+   "session_incomplete": true
+  },
+  "BTC_SPOT": {
+   "display": "BTCUSDT",
+   "venue": "Binance spot (data-api.binance.vision)",
+   "utc_close_2026_12_09": 50433.05,
+   "utc_close_2026_12_10": 46920.25,
+   "utc_change_pct_2026_12_10": -6.97,
+   "current_utc_day_high": 47441.16,
+   "current_utc_day_low": 46211.53,
+   "last_binance": 46957.19,
+   "chg_pct_vs_utc_prev_close": 0.08,
+   "session_incomplete": true
+  },
+  "SEMIS_AI": {
+   "SOX_close_2026_12_10": 8794.95,
+   "SOX_change_pct": -4.69,
+   "SMH_close_2026_12_10": 413.49,
+   "SMH_change_pct": -5.11,
+   "SMH_premarket": 414,
+   "SMH_premarket_pct": 0.12,
+   "NVDA_close_2026_12_10": 125.57,
+   "NVDA_change_pct": -5.46,
+   "NVDA_premarket_pct": 0.63,
+   "AVGO_close_2026_12_10": 322.66,
+   "AVGO_change_pct": 1.99,
+   "AVGO_premarket_pct": -0.08,
+   "MU_change_pct": -3.97,
+   "AMD_change_pct": -6.94
+  },
+  "drivers": {
+   "VIX_close_2026_12_10": 26.23,
+   "VIX_latest": 26.77,
+   "DXY_close_2026_12_10": 105.67,
+   "DXY_latest": 104.992,
+   "US10Y_official_2026_12_10": 4.93,
+   "US10Y_official_2026_12_09": 4.92,
+   "US10Y_real_official_2026_12_10": 2.8,
+   "US10Y_real_official_2026_12_09": 2.81,
+   "TLT_change_pct_2026_12_10": 0.59
+  }
+ },
+ "events": [
+  {
+   "time_beijing": "2026-12-10 21:30",
+   "importance": "高(5)",
+   "event": "US CPI November",
+   "actual": "headline m/m -0.1%, y/y 3.7%; core m/m 0.2%, y/y 2.9%",
+   "consensus": "same as actual",
+   "status": "printed",
+   "reaction": "/ES rebounded to 7273.75 in the next hour, then fell; Thu futures daily close 7053.00 (-2.91%)"
+  },
+  {
+   "time_beijing": "2026-12-10",
+   "importance": "高(4)",
+   "event": "AI financing worries; Nscale pauses Anthropic data center",
+   "status": "printed",
+   "reaction": "SOX -4.69%, SMH -5.11%, AMD -6.94%"
+  },
+  {
+   "time_beijing": "2026-12-11 02:00",
+   "importance": "中(3)",
+   "event": "30-year Treasury auction",
+   "actual": "5.300%",
+   "previous": "5.441%",
+   "bid_to_cover": 2.57,
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-11 Asia session",
+   "importance": "中(3)",
+   "event": "Crude geopolitical premium unwind (/CL key catalyst, not inventory)",
+   "status": "printed",
+   "reaction": "/CL session low 77.55, last 78.16 (-4.58%)"
+  },
+  {
+   "time_beijing": "2026-12-15 early morning",
+   "importance": "高(4)",
+   "event": "Oracle earnings after US close Mon 12-14",
+   "consensus_eps": 1.56,
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-15 21:30",
+   "importance": "中(3)",
+   "event": "US PPI",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 05:30",
+   "importance": "中(3)",
+   "event": "API crude inventories (/CL key catalyst)",
+   "previous": "+2.231M",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 23:30",
+   "importance": "中(3)",
+   "event": "EIA crude inventories (/CL key catalyst)",
+   "previous": "+2.360M",
+   "status": "pending"
+  }
+ ],
+ "one_way_candidates": [
+  {
+   "symbol": "KOSPI/SMH",
+   "direction": "down",
+   "mode": "周四反弹失败后的趋势下跌，KOSPI 逼近 5,000",
+   "missing": "Friday US cash confirmation; SMH premarket +0.12%"
+  },
+  {
+   "symbol": "/CL",
+   "direction": "down",
+   "mode": "地缘溢价回吐 + 跌破 80.80",
+   "missing": "durability of de-escalation; next inventories"
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "down (premarket rebound)",
+   "mode": "治理风波 + AI 融资担忧",
+   "missing": "premarket +0.63%"
+  }
+ ]
+}

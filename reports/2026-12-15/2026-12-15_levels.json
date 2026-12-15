@@ -1,0 +1,293 @@
+{
+ "version": 2,
+ "date": "2026-12-15",
+ "stage": "final",
+ "generated_beijing": "2026-12-15 18:12 北京时间",
+ "scenarios": [],
+ "scope": [
+  "NIKKEI",
+  "CHINA_SHCOMP",
+  "CHINA_CSI300",
+  "HSI",
+  "KOSPI",
+  "KOSDAQ",
+  "ES",
+  "SPY",
+  "SPX",
+  "GC",
+  "CL",
+  "BTC_SPOT",
+  "SEMIS_AI",
+  "FLOWS"
+ ],
+ "notes": {
+  "scope_change": "2026-12-09 t126u-t129u: event-line spine with importance tags 高/中/低 + autonomous per-asset mode reads (today / this week / possible shift, labeled 推测); user-facing times 北京时间 only; /CL mandatory with API/EIA flagged; no chart-setup TA.",
+  "live_sources": "TradingView public scanner (futures delayed ~10m, ~18:10 北京时间; continuous GC1!/CL1! returned stale Monday snapshot, used GCG2027/CLF2027), Yahoo chart API, Nasdaq quote info (premarket 18:10 北京时间) and economic/earnings calendars, Binance data-api (BTCUSDT spot), US Treasury yield curve CSVs through 2026-12-14, Google News RSS.",
+  "calendar_shift": "Nasdaq economic calendar query date is one day after the actual event date; corrected. Earnings calendar not shifted.",
+  "gaps": "FRED DFII10 not retrieved; etfIQ weekly flows failed (301); no verified CFTC positioning; Korea foreign net selling final close figure not verified; BTC ETF daily flows not verified; Oracle backlog/cash burn from published headlines only."
+ },
+ "symbols": {
+  "NIKKEI": {
+   "session_date": "2026-12-15",
+   "close": 58198.21,
+   "change_pts": -485.35,
+   "change_pct": -0.827,
+   "prior_close_2026_12_14": 58683.56,
+   "published_pct_note": "Investing.com reported -0.62%"
+  },
+  "CHINA_SHCOMP": {
+   "session_date": "2026-12-15",
+   "close": 3627.56,
+   "change_pct": -0.138,
+   "prior_close_2026_12_14": 3632.58
+  },
+  "CHINA_CSI300": {
+   "session_date": "2026-12-15",
+   "close": 3991.33,
+   "change_pct": -0.173,
+   "prior_close_2026_12_14": 3998.25
+  },
+  "HSI": {
+   "session_date": "2026-12-15",
+   "close": 22126.36,
+   "change_pct": -0.922,
+   "prior_close_2026_12_14": 22332.37
+  },
+  "KOSPI": {
+   "session_date": "2026-12-15",
+   "close": 5010.04,
+   "change_pct": -2.362,
+   "intraday_low": 4899.99,
+   "prior_close_2026_12_14": 5131.24
+  },
+  "KOSDAQ": {
+   "session_date": "2026-12-15",
+   "close": 740.52,
+   "change_pct": 0.865,
+   "prior_close_2026_12_14": 734.17
+  },
+  "ES": {
+   "display": "/ES",
+   "contract": "ESZ26",
+   "prior_session_date": "2026-12-14",
+   "prior_daily_close": 6991.75,
+   "prior_change_pct": -1.09,
+   "new_session_high": 7126.0,
+   "new_session_low": 7058.75,
+   "last_tv": 7097.0,
+   "chg_pct": 1.505,
+   "session_incomplete": true
+  },
+  "NQ": {
+   "display": "/NQ",
+   "contract": "NQZ26",
+   "prior_session_date": "2026-12-14",
+   "prior_daily_close": 25987.25,
+   "last_tv": 26424.0,
+   "chg_pct": 1.681
+  },
+  "SPY": {
+   "prior_session_date": "2026-12-14",
+   "close_yahoo": 697.43,
+   "close_nasdaq": 697.44,
+   "change_pct": -1.11,
+   "premarket": {
+    "source": "Nasdaq",
+    "time": "2026-12-15 18:10 北京时间",
+    "last": 701.34,
+    "change_pct": 0.56
+   }
+  },
+  "SPX": {
+   "prior_session_date": "2026-12-14",
+   "close": 6984.58,
+   "change_pct": -1.155,
+   "intraday_high": 7126.6,
+   "intraday_low": 6983.69,
+   "prior_close_2026_12_11": 7066.17
+  },
+  "GC": {
+   "display": "/GC",
+   "contract": "GCG27",
+   "prior_session_date": "2026-12-14",
+   "prior_daily_close": 3689.6,
+   "prior_change_pct": -1.45,
+   "new_session_high": 3733.4,
+   "new_session_low": 3673.3,
+   "last_tv": 3726.0,
+   "chg_pct": 0.987,
+   "session_incomplete": true
+  },
+  "CL": {
+   "display": "/CL",
+   "contract": "CLF27",
+   "prior_session_date": "2026-12-14",
+   "prior_daily_close": 77.52,
+   "prior_change_pct": 0.41,
+   "new_session_high": 78.05,
+   "new_session_low": 76.9,
+   "last_tv": 77.05,
+   "chg_pct": -0.606,
+   "session_incomplete": true
+  },
+  "BTC_SPOT": {
+   "display": "BTCUSDT",
+   "venue": "Binance spot (data-api.binance.vision)",
+   "utc_close_2026_12_12": 47625.38,
+   "utc_close_2026_12_13": 47601.21,
+   "utc_close_2026_12_14": 45740.22,
+   "current_utc_day_high": 45906.19,
+   "current_utc_day_low": 43675.0,
+   "last_binance": 44985.44,
+   "chg_pct_vs_utc_prev_close": -1.65,
+   "session_incomplete": true
+  },
+  "SEMIS_AI": {
+   "SOX_close_2026_12_14": 8886.08,
+   "SOX_change_pct": -3.07,
+   "SMH_close_2026_12_14": 414.88,
+   "SMH_change_pct": -2.85,
+   "SMH_premarket_pct": 0.46,
+   "NVDA_close_2026_12_14": 123.62,
+   "NVDA_change_pct": -3.07,
+   "NVDA_premarket_pct": 0.1,
+   "AVGO_close_2026_12_14": 348.12,
+   "AVGO_change_pct": -0.76,
+   "AVGO_premarket_pct": 1.4,
+   "MU_close_2026_12_14": 739.65,
+   "MU_change_pct": -2.26,
+   "MU_premarket_pct": 1.56,
+   "ORCL_close_2026_12_14": 98.625,
+   "ORCL_change_pct": 1.49,
+   "ORCL_premarket": 101.05,
+   "ORCL_premarket_pct": 2.48,
+   "ORCL_after_hours_high_approx": 102.7
+  },
+  "DRIVERS": {
+   "UST10Y_official_2026_12_14": 4.86,
+   "UST10Y_official_2026_12_11": 4.88,
+   "UST10Y_real_2026_12_14": 2.78,
+   "DXY_tv": 105.961,
+   "VIX_close_2026_12_14": 24.61,
+   "VIX_now": 23.64
+  }
+ },
+ "events": [
+  {
+   "time_beijing": "2026-12-14 US cash",
+   "importance": "高(4)",
+   "event": "US stocks faded from early gains; SOX -3.07%",
+   "status": "printed",
+   "reaction": "SPX 6984.58 (-1.15%), closed near low 6983.69"
+  },
+  {
+   "time_beijing": "2026-12-14 US session",
+   "importance": "中(3)",
+   "event": "Fed Musalem hawkish remarks",
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-15 ~05:05",
+   "importance": "高(4)",
+   "event": "Oracle earnings after US close Mon 12-14",
+   "actual_eps": "1.95",
+   "consensus_eps": "1.56",
+   "status": "printed",
+   "reaction": "ORCL after-hours ~102.7 then faded; premarket +2.48%; Asia chips fell"
+  },
+  {
+   "time_beijing": "2026-12-15 10:00",
+   "importance": "中(3)",
+   "event": "China Nov industrial production / retail sales",
+   "actual": "IP 4.6%, retail 0.5%",
+   "consensus": "IP 5.0%, retail 0.8%",
+   "status": "printed",
+   "reaction": "Shanghai -0.14%, HSI -0.92%"
+  },
+  {
+   "time_beijing": "2026-12-15 Asia",
+   "importance": "中(3)",
+   "event": "Korea foreign investors 8th straight net selling day",
+   "status": "printed",
+   "reaction": "KOSPI intraday low 4899.99, close 5010.04 (-2.36%)"
+  },
+  {
+   "time_beijing": "2026-12-15 21:30",
+   "importance": "中(3)",
+   "event": "US PPI",
+   "consensus": "-0.1% m/m",
+   "previous": "0.3%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 05:30",
+   "importance": "中(3)",
+   "event": "API crude inventories (/CL key catalyst)",
+   "consensus": "-0.700M bbl",
+   "previous": "+2.231M bbl",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 21:30",
+   "importance": "中(3)",
+   "event": "US retail sales",
+   "consensus": "0.0%",
+   "previous": "0.2%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 23:30",
+   "importance": "中(3)",
+   "event": "EIA crude inventories (/CL key catalyst)",
+   "previous": "+2.360M bbl",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-18 early morning",
+   "importance": "高(4)",
+   "event": "Micron earnings after US close Thu 12-17",
+   "consensus_eps": "38.01",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-18 11:00",
+   "importance": "中(3)",
+   "event": "BoJ rate decision",
+   "consensus": "1.50%",
+   "previous": "1.25%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-24 21:30",
+   "importance": "高(4)",
+   "event": "US PCE and GDP",
+   "status": "pending"
+  }
+ ],
+ "one_way_candidates": [
+  {
+   "symbol": "KOSPI / memory chain",
+   "direction": "down",
+   "mode": "5,000 抄底仓被击穿后收回；Oracle 利好不涨；外资连续第八日净卖出",
+   "missing": "外资收盘最终卖出额"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "direction": "down",
+   "mode": "加速下跌后弱反弹，跌破 12-11 低点 45,649",
+   "missing": "ETF 日度资金流"
+  },
+  {
+   "symbol": "NVDA / semis",
+   "direction": "down (medium evidence)",
+   "mode": "周一 SOX -3.07%，盘前 NVDA 只 +0.10%，反弹未扩散",
+   "missing": "英伟达中国发运暂停的影响量化"
+  },
+  {
+   "symbol": "ORCL",
+   "direction": "up (stock level)",
+   "mode": "财报超预期，盘前 +2.48%，利好未扩散到板块",
+   "missing": "现金消耗与积压订单下降的影响"
+  }
+ ]
+}

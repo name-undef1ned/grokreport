@@ -1,0 +1,302 @@
+{
+ "version": 2,
+ "date": "2026-12-16",
+ "stage": "final",
+ "generated_beijing": "2026-12-16 18:15 北京时间",
+ "scenarios": [],
+ "scope": [
+  "NIKKEI",
+  "CHINA_SHCOMP",
+  "CHINA_CSI300",
+  "HSI",
+  "KOSPI",
+  "KOSDAQ",
+  "ES",
+  "SPY",
+  "SPX",
+  "GC",
+  "CL",
+  "BTC_SPOT",
+  "SEMIS_AI",
+  "FLOWS"
+ ],
+ "notes": {
+  "scope_change": "2026-12-09 t126u-t129u: event-line spine with importance tags 高/中/低 + autonomous per-asset mode reads (today / this week / possible shift, labeled 推测); user-facing times 北京时间 only; /CL mandatory with API/EIA flagged; no chart-setup TA.",
+  "live_sources": "Yahoo chart API (specific contracts ESH27/NQH27/GCG27/CLF27, ~18:10 北京时间), Nasdaq quote info (premarket ~18:09 北京时间) and economic/earnings calendars, Binance data-api (BTCUSDT spot ~18:11 北京时间), TradingView public scanner (continuous ES1!/NQ1!/CL1! returned stale Tuesday snapshot), US Treasury yield curve CSVs through 2026-12-15, Google News RSS.",
+  "contract_roll": "/ES and /NQ rolled to March 2027 (ESH27/NQH27) by volume. 2026-12-15 report labeled /ES as ESZ26 but its levels matched ESH27.",
+  "calendar_shift": "Nasdaq economic calendar query date is one day after the actual event date; corrected. Earnings calendar not shifted.",
+  "gaps": "FRED DFII10 not retrieved; etfIQ weekly flows failed (301); VIX 12-15 close not retrieved; no verified CFTC positioning; Korea foreign net selling final figure not verified; BTC ETF outflow single-source; Yahoo daily close blank for 12-15 US equities (used Nasdaq close / Yahoo last)."
+ },
+ "symbols": {
+  "NIKKEI": {
+   "session_date": "2026-12-16",
+   "close": 58033.11,
+   "change_pts": -165.1,
+   "change_pct": -0.28,
+   "open": 57486.67,
+   "high": 58375.63,
+   "low": 56803.63,
+   "prior_close_2026_12_15": 58198.21
+  },
+  "CHINA_SHCOMP": {
+   "session_date": "2026-12-16",
+   "close": 3622.14,
+   "change_pct": -0.15,
+   "prior_close_2026_12_15": 3627.56
+  },
+  "CHINA_CSI300": {
+   "session_date": "2026-12-16",
+   "close": 3995.2,
+   "change_pct": 0.1,
+   "prior_close_2026_12_15": 3991.33
+  },
+  "HSI": {
+   "session_date": "2026-12-16",
+   "close": 21956.81,
+   "change_pct": -0.77,
+   "prior_close_2026_12_15": 22126.36
+  },
+  "KOSPI": {
+   "session_date": "2026-12-16",
+   "close": 5039.69,
+   "change_pct": 0.59,
+   "open": 4883.31,
+   "intraday_low": 4862.12,
+   "intraday_high": 5079.62,
+   "prior_close_2026_12_15": 5010.04
+  },
+  "KOSDAQ": {
+   "session_date": "2026-12-16",
+   "close": 732.52,
+   "change_pct": -1.08,
+   "prior_close_2026_12_15": 740.52
+  },
+  "ES": {
+   "display": "/ES",
+   "contract": "ESH27",
+   "prior_session_date": "2026-12-15",
+   "prior_daily_close": 6959.75,
+   "prior_change_pct": -1.34,
+   "new_session_open": 6968.0,
+   "new_session_high": 7017.75,
+   "new_session_low": 6922.25,
+   "last_yahoo": 7006.75,
+   "chg_pct": 0.68,
+   "session_incomplete": true
+  },
+  "NQ": {
+   "display": "/NQ",
+   "contract": "NQH27",
+   "prior_session_date": "2026-12-15",
+   "prior_daily_close": 26016.25,
+   "new_session_high": 26363.0,
+   "new_session_low": 25811.5,
+   "last_yahoo": 26297.0,
+   "chg_pct": 1.08
+  },
+  "SPY": {
+   "prior_session_date": "2026-12-15",
+   "close_nasdaq": 688.535,
+   "change_pct": -1.28,
+   "premarket": {
+    "source": "Nasdaq",
+    "time": "2026-12-16 18:09 北京时间",
+    "last": 693.43,
+    "change_pct": 0.71
+   }
+  },
+  "SPX": {
+   "prior_session_date": "2026-12-15",
+   "close": 6893.46,
+   "change_pct": -1.3,
+   "intraday_high": 7025.14,
+   "intraday_low": 6893.32,
+   "prior_close_2026_12_14": 6984.58
+  },
+  "GC": {
+   "display": "/GC",
+   "contract": "GCG27",
+   "prior_session_date": "2026-12-15",
+   "prior_daily_close": 3738.1,
+   "prior_change_pct": 1.31,
+   "new_session_high": 3727.2,
+   "new_session_low": 3667.7,
+   "last_yahoo": 3682.8,
+   "chg_pct": -1.48,
+   "session_incomplete": true
+  },
+  "CL": {
+   "display": "/CL",
+   "contract": "CLF27",
+   "prior_session_date": "2026-12-15",
+   "prior_daily_close": 76.08,
+   "prior_change_pct": -1.86,
+   "new_session_high": 76.74,
+   "new_session_low": 75.81,
+   "last_yahoo": 76.52,
+   "chg_pct": 0.58,
+   "session_incomplete": true,
+   "note": "snapshot, not settlement"
+  },
+  "BTC_SPOT": {
+   "display": "BTCUSDT",
+   "venue": "Binance spot (data-api.binance.vision)",
+   "utc_close_2026_12_13": 47601.21,
+   "utc_close_2026_12_14": 45740.22,
+   "utc_close_2026_12_15": 44306.35,
+   "current_utc_day_high": 45239.99,
+   "current_utc_day_low": 43411.0,
+   "last_binance": 44025.62,
+   "chg_pct_vs_utc_prev_close": -0.63,
+   "session_incomplete": true
+  },
+  "SEMIS_AI": {
+   "SOX_close_2026_12_15": 8840.19,
+   "SOX_change_pct": -0.52,
+   "SMH_close_2026_12_15": 409.45,
+   "SMH_change_pct": -1.31,
+   "SMH_premarket_pct": 2.21,
+   "NVDA_close_2026_12_15": 119.13,
+   "NVDA_change_pct": -3.63,
+   "NVDA_premarket_pct": 1.68,
+   "AMD_close_2026_12_15": 415.55,
+   "AMD_change_pct": 1.73,
+   "AMD_premarket_pct": 2.78,
+   "MU_close_2026_12_15": 743.75,
+   "MU_change_pct": 0.55,
+   "MU_premarket_pct": 3.26,
+   "AVGO_close_2026_12_15": 349.88,
+   "AVGO_change_pct": 0.51,
+   "AVGO_premarket_pct": 1.82,
+   "ORCL_close_2026_12_15": 108.355,
+   "ORCL_change_pct": 9.89,
+   "ORCL_premarket_pct": 0.79
+  },
+  "DRIVERS": {
+   "UST10Y_official_2026_12_15": 4.84,
+   "UST10Y_official_2026_12_14": 4.86,
+   "UST10Y_real_2026_12_15": 2.77,
+   "DXY_yahoo": 106.2,
+   "VIX_now": 24.4,
+   "VIX_close_2026_12_15": null
+  }
+ },
+ "events": [
+  {
+   "time_beijing": "2026-12-15 US cash",
+   "importance": "高(4)",
+   "event": "US stocks fell again, closed near low; NVDA -3.63%, ORCL +9.89%",
+   "status": "printed",
+   "reaction": "SPX 6893.46 (-1.30%), low 6893.32"
+  },
+  {
+   "time_beijing": "2026-12-15 21:30",
+   "importance": "中(3)",
+   "event": "US Nov PPI",
+   "actual": "PPI m/m -0.1%, y/y 5.7%; core m/m 0.4%, core y/y 4.9%",
+   "consensus": "m/m -0.1%, y/y 5.9%; core m/m 0.2%, core y/y 5.1%",
+   "status": "printed",
+   "reaction": "hot core PPI, stocks fell, hike expectations rose"
+  },
+  {
+   "time_beijing": "2026-12-16 05:30",
+   "importance": "中(3)",
+   "event": "API crude inventories (/CL key catalyst; low for broad risk)",
+   "actual": "-1.432M",
+   "consensus": "+0.500M",
+   "previous": "+2.231M",
+   "status": "printed",
+   "reaction": "/CL modest rebound, last +0.58%"
+  },
+  {
+   "time_beijing": "2026-12-16 Asia",
+   "importance": "中(3)",
+   "event": "Korea foreigners 9th straight day net selling; KOSPI broke 5,000 intraday and recovered",
+   "status": "printed",
+   "reaction": "KOSPI low 4862.12, close 5039.69 (+0.59%)"
+  },
+  {
+   "time_beijing": "2026-12-16 21:30",
+   "importance": "中(3)",
+   "event": "US retail sales",
+   "consensus": "0.0%",
+   "previous": "0.2%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 22:45",
+   "importance": "低(2)",
+   "event": "US S&P Global flash PMIs",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-16 23:30",
+   "importance": "中(3)",
+   "event": "EIA crude inventories (/CL key catalyst; low for broad risk)",
+   "consensus": "+2.100M",
+   "previous": "+2.360M",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-17 21:15",
+   "importance": "中(3)",
+   "event": "ECB rate decision",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-17 21:30",
+   "importance": "中(3)",
+   "event": "US initial jobless claims",
+   "consensus": "195K",
+   "previous": "193K",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-18 early morning",
+   "importance": "高(4)",
+   "event": "Micron earnings after US close Thu 12-17",
+   "consensus_eps": "38.22",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-18 11:00",
+   "importance": "中(3)",
+   "event": "BOJ rate decision",
+   "consensus": "1.50%",
+   "previous": "1.25%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-24 21:30",
+   "importance": "高(4)",
+   "event": "US PCE and GDP",
+   "status": "pending"
+  }
+ ],
+ "one_way_candidates": [
+  {
+   "symbol": "NVDA",
+   "direction": "down (medium evidence)",
+   "mode": "leader divergence: NVDA -3.63% while AMD/MU/AVGO rose; China shipment halt and management headlines",
+   "missing": "news impact quantification; premarket +1.68%"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "direction": "down",
+   "mode": "weak low-level chop, broke 43,675, dollar firm",
+   "missing": "ETF outflow single-source"
+  },
+  {
+   "symbol": "KOSPI / memory chain",
+   "direction": "unclear",
+   "mode": "5,000 broken intraday two days running and recovered; foreign selling 9th day",
+   "missing": "final foreign/institution flows"
+  },
+  {
+   "symbol": "/GC",
+   "direction": "down (medium evidence)",
+   "mode": "gave back Tuesday rebound, dollar stronger",
+   "missing": "gold ETF flows"
+  }
+ ]
+}

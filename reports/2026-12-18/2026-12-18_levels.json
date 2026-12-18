@@ -1,0 +1,331 @@
+{
+ "version": 2,
+ "date": "2026-12-18",
+ "stage": "final",
+ "generated_beijing": "2026-12-18 18:15 北京时间",
+ "scenarios": [],
+ "scope": [
+  "NIKKEI",
+  "CHINA_SHCOMP",
+  "CHINA_CSI300",
+  "HSI",
+  "KOSPI",
+  "KOSDAQ",
+  "ES",
+  "SPY",
+  "SPX",
+  "GC",
+  "CL",
+  "BTC_SPOT",
+  "SEMIS_AI",
+  "FLOWS"
+ ],
+ "notes": {
+  "scope_change": "2026-12-09 t126u-t129u: event-line spine with importance tags 高/中/低 + autonomous per-asset mode reads (today / this week / possible shift, labeled 推测); user-facing times 北京时间 only; /CL mandatory with API/EIA flagged; no chart-setup TA.",
+  "live_sources": "Yahoo chart API returned 403 and Nasdaq API connection failed today; used CNBC quotes + CNBC chart bars (specific contracts ESH27/NQH27/GCG27/CLG27/CLF27, ~18:10-18:13 北京时间), TradingView scanner (CSI300), Binance data-api (BTCUSDT spot ~18:13 北京时间), US Treasury yield curve CSVs through 2026-12-17, Google News RSS and web search. Economic calendar reused from 2026-12-17 fetch.",
+  "contract_roll": "/ES ESH27, /NQ NQH27, /GC GCG27. /CL active contract CLG27 (today session volume ~29,959 vs CLF27 ~2,882; CLF27 expires 12-21). Futures prior values are CNBC previous-close references, not official settlements.",
+  "calendar_shift": "Nasdaq economic calendar query date is one day after the actual event date; corrected. Earnings calendar not shifted. Next API crude inventories is 2026-12-23 05:30 北京时间 (2026-12-17 report said 12-24; corrected). Nike reported Thu 12-17 after close per earnings calendar.",
+  "gaps": "FRED DFII10 not retrieved (used Treasury real yield curve 12-17 10Y 2.86%); etfIQ weekly flows failed (301); Carnival earnings actual not retrieved; US equity ETF weekly flows not retrieved; BTC spot ETF flows inconsistent across news sources; no verified CFTC/options positioning."
+ },
+ "symbols": {
+  "NIKKEI": {
+   "session_date": "2026-12-18",
+   "close": 60482.35,
+   "change_pct": 1.2,
+   "open": 60168.13,
+   "high": 60915.44,
+   "low": 60168.13,
+   "prior_close_2026_12_17": 59765.96
+  },
+  "CHINA_SHCOMP": {
+   "session_date": "2026-12-18",
+   "close": 3619.74,
+   "change_pct": 0.1,
+   "prior_close_2026_12_17": 3616.04,
+   "source": "CNBC"
+  },
+  "CHINA_CSI300": {
+   "session_date": "2026-12-18",
+   "close": 3990.7,
+   "change_pct": -0.05,
+   "prior_close_2026_12_17": 3992.54,
+   "source": "TradingView scanner"
+  },
+  "HSI": {
+   "session_date": "2026-12-18",
+   "close": 22006.64,
+   "change_pct": 0.61,
+   "prior_close_2026_12_17": 21872.67
+  },
+  "KOSPI": {
+   "session_date": "2026-12-18",
+   "close": 5150.48,
+   "change_pct": -0.06,
+   "open": 5145.57,
+   "intraday_low": 5113.76,
+   "intraday_high": 5236.44,
+   "prior_close_2026_12_17": 5153.66
+  },
+  "KOSDAQ": {
+   "session_date": "2026-12-18",
+   "close": 746.92,
+   "change_pct": 0.47,
+   "prior_close_2026_12_17": 743.46
+  },
+  "ES": {
+   "display": "/ES",
+   "contract": "ESH27",
+   "prior_session_date": "2026-12-17",
+   "prior_close_ref": 7260.75,
+   "new_session_open": 7241.0,
+   "new_session_high": 7251.75,
+   "new_session_low": 7218.5,
+   "last": 7247.25,
+   "chg_pct": -0.19,
+   "session_incomplete": true,
+   "source": "CNBC"
+  },
+  "NQ": {
+   "display": "/NQ",
+   "contract": "NQH27",
+   "prior_session_date": "2026-12-17",
+   "prior_close_ref": 27668.0,
+   "new_session_high": 27576.25,
+   "new_session_low": 27371.0,
+   "last": 27548.75,
+   "chg_pct": -0.43,
+   "source": "CNBC"
+  },
+  "SPY": {
+   "prior_session_date": "2026-12-17",
+   "close": 719.14,
+   "change_pct": 3.3,
+   "premarket": {
+    "source": "CNBC extended quote",
+    "time": "2026-12-18 18:12 北京时间",
+    "last": 714.38,
+    "change_pct": -0.66
+   }
+  },
+  "SPX": {
+   "prior_session_date": "2026-12-17",
+   "close": 7196.6,
+   "change_pct": 3.19,
+   "intraday_high": 7198.5,
+   "intraday_low": 7055.47,
+   "prior_close_2026_12_16": 6974.08
+  },
+  "GC": {
+   "display": "/GC",
+   "contract": "GCG27",
+   "prior_session_date": "2026-12-17",
+   "prior_daily_close": 3734.6,
+   "new_session_high": 3731.8,
+   "new_session_low": 3664.9,
+   "last": 3667.4,
+   "chg_pct": -1.8,
+   "session_incomplete": true,
+   "source": "CNBC"
+  },
+  "CL": {
+   "display": "/CL",
+   "contract": "CLG27",
+   "prior_session_date": "2026-12-17",
+   "prior_close_ref": 80.91,
+   "new_session_high": 80.82,
+   "new_session_low": 79.85,
+   "last": 80.4,
+   "chg_pct": -0.63,
+   "session_incomplete": true,
+   "note": "snapshot, not settlement; press cites WTI Thu settle 81.51 (+4%) on front-month CLF27, not converted; CLF27 last 80.90 for reference"
+  },
+  "BTC_SPOT": {
+   "display": "BTCUSDT",
+   "venue": "Binance spot (data-api.binance.vision)",
+   "utc_close_2026_12_15": 44306.35,
+   "utc_close_2026_12_16": 44038.03,
+   "utc_close_2026_12_17": 44843.37,
+   "utc_high_2026_12_17": 46493.32,
+   "current_utc_day_high": 45534.3,
+   "current_utc_day_low": 44206.3,
+   "last_binance": 44288.02,
+   "chg_pct_vs_utc_prev_close": -1.24,
+   "session_incomplete": true
+  },
+  "SEMIS_AI": {
+   "SOX_close_2026_12_17": 10180.03,
+   "SOX_change_pct": 8.65,
+   "SMH_close_2026_12_17": 468.28,
+   "SMH_change_pct": 8.33,
+   "SMH_premarket_pct": -1.75,
+   "NVDA_close_2026_12_17": 137.77,
+   "NVDA_change_pct": 11.75,
+   "NVDA_premarket_pct": -1.71,
+   "AMD_close_2026_12_17": 507.18,
+   "AMD_change_pct": 11.6,
+   "AMD_premarket_pct": -2.21,
+   "MU_close_2026_12_17": 859.81,
+   "MU_change_pct": 7.24,
+   "MU_premarket_pct": -5.75,
+   "AVGO_close_2026_12_17": 389.05,
+   "AVGO_change_pct": 7.87,
+   "AVGO_premarket_pct": -1.04,
+   "ORCL_close_2026_12_17": 120.01,
+   "ORCL_change_pct": 6.75
+  },
+  "DRIVERS": {
+   "UST10Y_official_2026_12_17": 4.99,
+   "UST10Y_official_2026_12_16": 4.9,
+   "UST10Y_real_2026_12_17": 2.86,
+   "DXY": 106.12,
+   "VIX_now": 20.89,
+   "VIX_close_2026_12_17": 20.38
+  }
+ },
+ "events": [
+  {
+   "time_beijing": "2026-12-17 21:15",
+   "importance": "中(3)",
+   "event": "ECB rate decision",
+   "actual": "deposit 2.75%",
+   "consensus": "2.75%",
+   "previous": "2.50%",
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-17 21:30",
+   "importance": "中(3)",
+   "event": "US initial jobless claims",
+   "actual": "181K",
+   "consensus": "195K",
+   "previous": "193K",
+   "status": "printed",
+   "reaction": "/ES rose after release; data clouded by state unemployment-portal cyberattacks (press)"
+  },
+  {
+   "time_beijing": "2026-12-17 21:30",
+   "importance": "低(2)",
+   "event": "Philadelphia Fed manufacturing index",
+   "actual": "2.3",
+   "consensus": "12.3",
+   "previous": "6.3",
+   "status": "printed"
+  },
+  {
+   "time_beijing": "2026-12-17 US cash",
+   "importance": "高(4)",
+   "event": "US stocks rallied, AI chips led",
+   "status": "printed",
+   "reaction": "SPX +3.19%, SOX +8.65%, NVDA +11.75%, AMD +11.60%, MU +7.24%"
+  },
+  {
+   "time_beijing": "2026-12-18 early morning",
+   "importance": "高(4)",
+   "event": "Micron FQ1 2027 earnings (after US close Thu 12-17)",
+   "actual": "revenue $63.61B; adj EPS $39.93; FQ2 revenue guide $68.0B ±$1.5B",
+   "consensus": "revenue $62.16B; adj EPS $38.44 (S&P Global via StockAnalysis); FQ2 revenue $67.38B",
+   "status": "printed",
+   "reaction": "MU premarket -5.75%; good news not rewarded"
+  },
+  {
+   "time_beijing": "2026-12-18 early morning",
+   "importance": "中(3)",
+   "event": "Nike FQ2 2027 earnings (after US close Thu 12-17)",
+   "actual": "revenue $11.02B (-11%); diluted EPS $0.37",
+   "consensus_eps": "0.36",
+   "status": "printed",
+   "reaction": "NKE premarket -2.97%"
+  },
+  {
+   "time_beijing": "2026-12-18 11:00",
+   "importance": "中(3)",
+   "event": "BOJ rate decision",
+   "actual": "1.50%",
+   "consensus": "1.50%",
+   "previous": "1.25%",
+   "status": "printed",
+   "reaction": "Nikkei +1.20%, back above 60,000; two dissents (press)"
+  },
+  {
+   "time_beijing": "2026-12-18 Asia",
+   "importance": "中(3)",
+   "event": "Asia mixed; Korea foreigners 11th day net selling",
+   "status": "printed",
+   "reaction": "Nikkei +1.20%, KOSPI -0.06%, HSI +0.61%"
+  },
+  {
+   "time_beijing": "2026-12-18 US cash",
+   "importance": "中(3)",
+   "event": "Quarterly options expiration (quad witching)",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-21 09:15",
+   "importance": "低(2)",
+   "event": "China LPR",
+   "previous": "5Y 3.50%; 1Y 3.00%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-23 05:30",
+   "importance": "中(3)",
+   "event": "API crude inventories (/CL key catalyst; low for broad risk)",
+   "previous": "-1.432M",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-23 23:30",
+   "importance": "中(3)",
+   "event": "EIA crude inventories (/CL key catalyst; low for broad risk)",
+   "previous": "-2.074M",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-23 23:00",
+   "importance": "低(2)",
+   "event": "US CB consumer confidence",
+   "previous": "103.3",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-24 21:30",
+   "importance": "高(4)",
+   "event": "US PCE and GDP",
+   "consensus": "core PCE y/y 2.50%; GDP 4.3%",
+   "previous": "core PCE y/y 3.30%",
+   "status": "pending"
+  },
+  {
+   "time_beijing": "2026-12-25",
+   "importance": "低(1)",
+   "event": "US Christmas market holiday",
+   "status": "pending"
+  }
+ ],
+ "one_way_candidates": [
+  {
+   "symbol": "MU / memory chain",
+   "direction": "down, post-earnings giveback (medium evidence)",
+   "mode": "beat and raise, premarket -5.75%; good news not rewarded",
+   "missing": "post-earnings options skew/positioning"
+  },
+  {
+   "symbol": "AMD / NVDA",
+   "direction": "down, giveback (medium-low evidence)",
+   "mode": "~+12% Thursday, premarket about -2% following MU",
+   "missing": "fund flows/options positioning"
+  },
+  {
+   "symbol": "KOSPI",
+   "direction": "weak (low evidence)",
+   "mode": "spiked to 5236 then closed flat; foreigners 11th day net selling",
+   "missing": "final foreign net selling figure"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "direction": "weak (low evidence)",
+   "mode": "rejected above 46,000, back below 45,000; ETF outflows (press)",
+   "missing": "consistent ETF daily flow data"
+  }
+ ]
+}
